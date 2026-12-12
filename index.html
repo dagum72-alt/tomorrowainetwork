@@ -965,6 +965,7 @@ html.lp-on{overflow:hidden}
 .sd-prog{margin-top:14px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .sd-prog li{display:flex;gap:12px;align-items:baseline;padding:16px 18px;border-radius:14px;border:1px solid #E1E7F2;background:#F7F9FC;font-weight:700;color:var(--ink);font-size:clamp(14.5px,.3vw + 13.4px,16px)}
 .sd-prog b{font-family:var(--of);color:#6B7A99;font-weight:600}
+.sd-prog small{display:block;margin-top:2px;font-size:.92em;font-weight:400;color:var(--ink-2);word-break:keep-all}@media(min-width:761px){.sd-time{grid-auto-flow:column;grid-template-rows:repeat(7,auto)}}
 .sd-cta{margin-top:clamp(24px,3.4vw,36px);padding-top:clamp(20px,3vw,28px);border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:12px}
 .sd-cta a{display:inline-flex;align-items:center;justify-content:center;padding:14px 26px;border-radius:99px;font-weight:700;font-size:15px;text-decoration:none}
 .sd-apply{background:var(--ink);color:#fff}
@@ -1545,7 +1546,7 @@ html.lp-on{overflow:hidden}
           <div class="r"><dt>주요 대상</dt><dd><span class="k">시민, 청년, 취약계층,</span> <span class="k">기업, 공공기관, AI 전문가</span></dd></div>
           <div class="r"><dt>주소</dt><dd><span class="k">부산시 수영구</span> <span class="k">수영로 465 6F</span></dd></div>
           <div class="r"><dt>대표전화</dt><dd><a href="tel:18008327">1800-8327</a></dd></div>
-          <div class="r"><dt>이메일</dt><dd><a href="mailto:t-ainet.org@gmail.com">t-ainet.org@gmail.com</a></dd></div>
+          <div class="r"><dt>이메일</dt><dd><a href="mailto:t.ainet.org@gmail.com">t.ainet.org@gmail.com</a></dd></div>
           <div class="r"><dt>웹사이트</dt><dd><a href="https://www.tomorrowainetwork.com" rel="noopener">www.tomorrowainetwork.com</a></dd></div>
           <div class="r"><dt>협력 대상</dt><dd><span class="k">중앙정부, 지방자치단체,</span> <span class="k">공공기관, 대학, 연구기관, 기업</span></dd></div>
         </dl>
@@ -1824,7 +1825,7 @@ html.lp-on{overflow:hidden}
     </div>
     <div class="cp">
       <p><span class="k">(사)내일의AI네트워크</span> <span class="k">설립 준비 중</span></p>
-      <p class="ct"><span class="k">부산시 수영구 수영로 465 6F</span> <span class="k">대표전화 <a href="tel:18008327">1800-8327</a></span> <span class="k">이메일 <a href="mailto:t-ainet.org@gmail.com">t-ainet.org@gmail.com</a></span> <span class="k"><a href="https://www.tomorrowainetwork.com" rel="noopener">www.tomorrowainetwork.com</a></span></p>
+      <p class="ct"><span class="k">부산시 수영구 수영로 465 6F</span> <span class="k">대표전화 <a href="tel:18008327">1800-8327</a></span> <span class="k">이메일 <a href="mailto:t.ainet.org@gmail.com">t.ainet.org@gmail.com</a></span> <span class="k"><a href="https://www.tomorrowainetwork.com" rel="noopener">www.tomorrowainetwork.com</a></span></p>
       <p><span class="k">본 사이트의 내용은 설립계획서(안) 기준이며</span> <span class="k">설립 절차에 따라 변경될 수 있습니다.</span></p>
       <p><span class="k">© 2026</span> <span class="k">Tomorrow's AI Network Association</span></p>
     </div>
@@ -2031,7 +2032,7 @@ if(form){
       <div class="lp-ft"><button type="button" class="lp-today">오늘 하루 보지 않기</button><button type="button" class="lp-close">닫기 ✕</button></div>
     </section>
     <section class="lp-card lp-poster" id="lpPoster" data-key="lp-summit-poster" data-until="2026-12-17T23:59:59+09:00">
-      <div class="lp-media"><img src="assets/summit-2026-main-v2.webp" alt="AI Future Summit 2026 · KAIST 미래전략 2027 특별 포럼 · 12월 17일(목) 그랜드모먼트 화이트홀 B2 · 네트워킹 PM 4:30–6:00, Summit PM 6:00–9:00 · 문의 1800-8327" width="740" height="1080"></div>
+      <div class="lp-media"><img src="assets/summit-2026-main-v3.webp" alt="AI Future Summit 2026 · KAIST 미래전략 2027 특별 포럼 · 12월 17일(목) 그랜드모먼트 화이트홀 B2 · 네트워킹 PM 4:30–6:00, Summit PM 6:00–9:00 · 문의 1800-8327" width="750" height="1030"></div>
       <button type="button" class="lp-more" id="lpMore" aria-haspopup="dialog">행사 자세히 보기 <span aria-hidden="true">→</span></button>
       <div class="lp-cta"><a class="lp-apply" href="https://forms.gle/9VhDfN8nLz2VdWdT6" target="_blank" rel="noopener" aria-label="AI Future Summit 2026 - KAIST 미래전략 2027 특별포럼 참여 신청서 (새 창)">참가 신청하기 ↗</a><a href="#join" class="lp-go">참가 문의 남기기</a></div>
       <div class="lp-ft"><button type="button" class="lp-today">오늘 하루 보지 않기</button><button type="button" class="lp-close">닫기 ✕</button></div>
@@ -2081,24 +2082,19 @@ if(form){
     <h2 id="sdT">AI FUTURE SUMMIT 2026</h2>
     <p class="sd-lead">KAIST 미래전략 2027 특별 포럼 — 리더의 AI가 기업의 미래를 결정합니다.<br>AI 시대, 새로운 사회계약을 묻고 답하다. 미래의 변화를 읽고, 기업의 성장 전략을 찾다.</p>
     <ul class="sd-posters">
-      <li><button type="button" data-zoom><img src="assets/summit-2026-main-v2.webp" alt="AI FUTURE SUMMIT 2026 메인 포스터 — AI 시대, 기술이 연결되고 사람이 만나고 비즈니스가 성장합니다 · 주요 행사 일정" loading="lazy" width="740" height="1080"></button></li>
+      <li><button type="button" data-zoom><img src="assets/summit-2026-main-v3.webp" alt="AI FUTURE SUMMIT 2026 메인 포스터 — AI 시대, 기술이 연결되고 사람이 만나고 비즈니스가 성장합니다 · 주요 행사 일정" loading="lazy" width="750" height="1030"></button></li>
       <li><button type="button" data-zoom><img src="assets/summit-2026-poster-2.webp" alt="AI FUTURE SUMMIT 2026 포스터 — (주)세종기술 김부장의 AI 급소 사례발표, 에이전트 AI로 AI를 지휘하라!" loading="lazy" width="1055" height="1491"></button></li>
       <li><button type="button" data-zoom><img src="assets/summit-2026-poster-3-b2.webp" alt="AI FUTURE SUMMIT 2026 포스터 — 특별공연 AI융합송년공연, 전자 바이올린 세미·테너 김지현·소프라노 박지은" loading="lazy" width="1055" height="1491"></button></li>
     </ul>
     <dl class="sd-info">
-      <div><dt>일시</dt><dd>2026년 12월 17일(목) 오후 6:00 <small>(네트워킹 오후 4:30부터)</small></dd></div>
+      <div><dt>일시</dt><dd>2026년 12월 17일(목) 18:00~21:00 <small>(네트워킹 16:30~18:00)</small></dd></div>
       <div><dt>장소</dt><dd>그랜드모먼트 화이트홀 B2</dd></div>
       <div><dt>공동주최</dt><dd>(사)내일의AI네트워크 · KAIST 미래전략연구센터 · 한국인공지능전문교육원</dd></div>
       <div><dt>주관</dt><dd>(유)씨네버스C&amp;C</dd></div>
       <div class="w"><dt>참가 안내</dt><dd>참가비 무료 · 사전 신청 · 지정석 운영 · Summit 참석자 도시락 제공</dd></div>
     </dl>
-    <h3 class="sd-h">프로그램</h3>
-    <ol class="sd-prog">
-      <li><b>01</b>KAIST 미래전략 2027 주제발표</li>
-      <li><b>02</b>CEO 미래토론 · 기업인 질의응답</li>
-      <li><b>03</b>AI × HUMAN 크리스마스 공연</li>
-      <li><b>04</b>TOMORROW VISION 2027</li>
-    </ol>
+    <h3 class="sd-h">행사 일정</h3>
+    <ol class="sd-prog sd-time"><li><b>16:30</b><span>네트워킹</span></li><li><b>18:00</b><span>석식</span></li><li><b>18:31</b><span>개막 영상</span></li><li><b>18:34</b><span>개막·축사·환영사<small>축사 정재민 KAIST 부총장 · 차재권 국립부경대 부총장 · 김수진 부산기술창업투자원 원장</small></span></li><li><b>18:54</b><span>발제 1 · AI 시대의 새로운 사회계약<small>서용석 KAIST 교수</small></span></li><li><b>19:12</b><span>발제 2 · AI 시대, 중소·중견기업의 생존과 도약<small>이대중 부산대 교수</small></span></li><li><b>19:18</b><span>발제 3 · 노동시장 이중구조와 대안<small>박가열 한국고용정보연구원</small></span></li><li><b>19:34</b><span>초청 발제 · 부산 제3개항 비전과 전략<small>초의수 신라대 명예교수</small></span></li><li><b>19:50</b><span>현장 질의응답<small>네 건의 발제</small></span></li><li><b>20:00</b><span>정책 프레젠테이션<small>지역 산업·경영 정책</small></span></li><li><b>20:10</b><span>기업 사례 발표<small>AI 에이전트의 업무자동화</small></span></li><li><b>20:28</b><span>축하 공연<small>전자바이올린·테너·소프라노</small></span></li><li><b>20:46</b><span>2027 비전 발표<small>투모로우 포럼 2027</small></span></li><li><b>20:54</b><span>폐막<small>21:00 행사 종료</small></span></li></ol>
     <div class="sd-cta">
       <a class="sd-apply" href="https://forms.gle/9VhDfN8nLz2VdWdT6" target="_blank" rel="noopener">참가 신청하기 ↗</a>
       <a class="sd-tel" href="tel:18008327">참가 문의 1800-8327</a>
