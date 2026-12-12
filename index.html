@@ -785,12 +785,7 @@ noscript style{display:none}
 .mnote{margin-top:14px;display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid #E7D3AE;border-radius:18px;padding:16px 18px;font-size:14.5px;color:var(--ink-2);line-height:1.6}
 .mnote b{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:#C08A2B;color:#fff}
 .mnote strong{color:var(--ink);margin-right:6px}
-.mtabs{margin-top:clamp(36px,5vw,56px)}
-.mt-tl{display:flex;flex-wrap:wrap;gap:8px}
-.mt-tl button{font:inherit;font-size:15px;font-weight:700;padding:12px 20px;border-radius:99px;border:1px solid #C9DCDB;background:#fff;color:var(--ink-2);cursor:pointer}
-.mt-tl button[aria-selected=true]{background:var(--ink);border-color:var(--ink);color:#fff}
-.mt-tl button:focus-visible{outline:3px solid var(--res);outline-offset:2px}
-.mp{margin-top:16px}
+.mp .tbl{margin-top:16px}.mp-in{margin-top:10px;font-size:clamp(15px,.3vw + 14px,17px);color:var(--ink-2);line-height:1.7;word-break:keep-all}
 .tbl{overflow-x:auto;border-radius:20px;border:1px solid #D3E0DF;background:#fff}
 .tbl table{width:100%;min-width:560px;border-collapse:collapse;font-size:clamp(14px,.3vw + 13px,15.5px)}
 .tbl th,.tbl td{padding:14px 16px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.55}
@@ -798,7 +793,11 @@ noscript style{display:none}
 .tbl tbody tr:last-child th,.tbl tbody tr:last-child td{border-bottom:0}
 .tbl tbody th{white-space:nowrap;color:var(--mcd,var(--ink));font-weight:700}
 .tbl .fee-c{white-space:nowrap;font-weight:700;color:var(--ink)}
-.tbl tr.p th{background:var(--mt)}
+.mp .tbl table{font-size:clamp(15px,.25vw + 14px,17px)}.mp .tbl thead th{font-size:inherit}
+.mp .tbl th,.mp .tbl td{vertical-align:middle;word-break:keep-all}.mp .tbl th+td,.mp .tbl td+td,.mp .tbl thead th+th{border-left:1px solid var(--line)}
+.mp .tbl tbody th{background:var(--mt);text-align:center;white-space:normal;border-bottom-color:#fff}.mp .tbl tr.full th{background:color-mix(in srgb,var(--mc) 20%,#fff)}
+.mp .bv-t thead th:first-child,.mp .fv-t .fee-c,.mp .fv-t .vt-c,.mp .fv-t thead th:nth-child(-n+3){text-align:center}
+.mp .bv-t tbody+tbody td,.mp .bv-t tbody+tbody th{border-top:1px solid var(--line)}.mp .bv-t tbody:not(:last-child) tr:last-child>*{border-bottom:0}
 .mcta{margin-top:clamp(28px,4vw,40px);display:flex;justify-content:center}
 .mcta .pt-go{text-decoration:none;padding:14px 26px;font-size:15px}
 @media(max-width:980px){.fees{grid-template-columns:1fr}}
@@ -836,11 +835,11 @@ noscript style{display:none}
 .mpben li::before{content:"";position:absolute;left:14px;top:15px;width:20px;height:20px;border-radius:50%;background:var(--res) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/12px no-repeat}
 #m-p .mpben li::before{background-color:#C08A2B}
 .mpben li strong{display:block}.mpben li span{display:block;margin-top:4px;font-size:14.5px;color:var(--ink-2);line-height:1.6}
-.tbl .bt{min-width:640px}.tbl .bt th{vertical-align:top}.tbl .bn{font-weight:700;color:var(--ink);width:13em}
-@media(max-width:700px){.mp .tbl table,.mp .tbl tbody,.mp .tbl tr,.mp .tbl th,.mp .tbl td{display:block;width:auto;min-width:0}.mp .tbl thead{display:none}
-  .mp .tbl tbody th{border:0;border-top:1px solid var(--line);padding:16px 16px 8px;font-size:16px}.mp .tbl tbody tr:first-child th{border-top:0}.mp .tbl tr.p th{background:none}
-  .mp .tbl td{border:0;padding:0 16px 8px}.mp .tbl td:last-child{padding-bottom:16px}
-  .mp .tbl td[data-l]{display:grid;grid-template-columns:6em 1fr;gap:8px}.mp .tbl td[data-l]::before{content:attr(data-l);font-weight:400;color:var(--ink-2)}}
+.mp .bv-t th:first-child,.mp .fv-t th:first-child{width:11em}.mp .bv-t .bv-n{font-weight:700;color:var(--mcd);width:15em}
+@media(max-width:700px){.mp .tbl table,.mp .tbl tbody,.mp .tbl tr,.mp .tbl tbody th,.mp .tbl td,.mp .bv-t .bv-n{display:block;width:auto;min-width:0}.mp .tbl thead{display:none}
+  .mp .tbl tbody th,.mp .bv-t th:first-child,.mp .fv-t th:first-child{width:auto;border:0;padding:12px 16px;font-size:16.5px;text-align:left}
+  .mp .tbl td,.mp .tbl td+td,.mp .tbl th+td,.mp .bv-t tbody+tbody td,.mp .bv-t tbody+tbody th{border:0;text-align:left}.mp .tbl td{padding:8px 16px 0}.mp .tbl td.bv-n{padding-top:16px}.mp .tbl tr:last-child td:last-child,.mp .fv-t td:last-child{padding-bottom:18px}
+  .mp .fv-t td[data-l]{display:grid;grid-template-columns:6em 1fr;gap:8px;text-align:left}.mp .fv-t td[data-l]::before{content:attr(data-l);font-weight:400;color:var(--ink-2)}}
 .form{scroll-margin-top:90px;min-width:0}.join-grid>*,.info dd{min-width:0}.info dd{overflow-wrap:anywhere}@media(max-width:480px){.info .k{white-space:normal}}
 .mpnote{margin-top:16px;display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid #E7D3AE;border-radius:16px;padding:14px 16px;font-size:14.5px;color:var(--ink-2);line-height:1.6}
 .mpnote b{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:#C08A2B;color:#fff;font-size:14px}
@@ -1502,25 +1501,26 @@ html.lp-on{overflow:hidden}
 
     <h3 class="mb-h rv">회원제 연회비</h3>
     <div class="fees rv">
-      <div class="fg g"><p class="fg-h">개인회원</p><ul><li class="fee g" data-page="m-g1" role="button" tabindex="0"><span class="mb-bd">준</span><strong>준회원</strong><p class="amt">10만원</p><p class="fd">AI 소식·행사 초청</p><span class="go-t" aria-hidden="true">혜택 보기 +</span></li><li class="fee g" data-page="m-g2" role="button" tabindex="0"><span class="mb-bd">정</span><strong>정회원</strong><p class="amt">30만원</p><p class="fd">의결권·무료 특강</p><span class="go-t" aria-hidden="true">혜택 보기 +</span></li></ul></div>
-      <div class="fg c"><p class="fg-h">기업회원</p><ul><li class="fee c" data-page="m-c1" role="button" tabindex="0"><span class="mb-bd">준</span><strong>준회원</strong><p class="amt">100만원</p><p class="fd">의결권·지원사업 안내</p><span class="go-t" aria-hidden="true">혜택 보기 +</span></li><li class="fee c" data-page="m-c2" role="button" tabindex="0"><span class="mb-bd">정</span><strong>정회원</strong><p class="amt">300만원</p><p class="fd">AX 상담·지원사업 협업</p><span class="go-t" aria-hidden="true">혜택 보기 +</span></li><li class="fee p" data-page="m-p" role="button" tabindex="0"><span class="mb-bd">P</span><strong>프리미어</strong><p class="amt">1,000만원</p><p class="fd">맞춤 워크숍·공동사업</p><span class="go-t" aria-hidden="true">혜택 보기 +</span></li></ul></div>
+      <div class="fg g"><p class="fg-h">개인회원</p><ul><li class="fee g" data-page="m-g1" role="button" tabindex="0"><span class="mb-bd">준</span><strong>준회원</strong><p class="amt">10만 원</p><p class="fd">AI 소식·행사 초청</p><span class="go-t" aria-hidden="true">혜택 보기 +</span></li><li class="fee g" data-page="m-g2" role="button" tabindex="0"><span class="mb-bd">정</span><strong>정회원</strong><p class="amt">30만 원</p><p class="fd">의결권·무료 특강</p><span class="go-t" aria-hidden="true">혜택 보기 +</span></li></ul></div>
+      <div class="fg c"><p class="fg-h">기업회원</p><ul><li class="fee c" data-page="m-c1" role="button" tabindex="0"><span class="mb-bd">준</span><strong>준회원</strong><p class="amt">100만 원</p><p class="fd">의결권·지원사업 안내</p><span class="go-t" aria-hidden="true">혜택 보기 +</span></li><li class="fee c" data-page="m-c2" role="button" tabindex="0"><span class="mb-bd">정</span><strong>정회원</strong><p class="amt">300만 원</p><p class="fd">AX 상담·지원사업 협업</p><span class="go-t" aria-hidden="true">혜택 보기 +</span></li><li class="fee p" data-page="m-p" role="button" tabindex="0"><span class="mb-bd">P</span><strong>프리미어</strong><p class="amt">1,000만 원</p><p class="fd">맞춤 워크숍·공동사업</p><span class="go-t" aria-hidden="true">혜택 보기 +</span></li></ul></div>
     </div>
     <p class="mnote rv"><b>+</b><span><strong>프리미어 확장 파트너십</strong> 기본 회비는 연 1,000만원이며, 대규모 공동사업·특별 후원 기업은 별도 파트너십 협약을 통해 연간 3,000만~5,000만원 이상의 협력 규모로 세부 협의 후 전략적 설계 가능.</span></p>
 
-    <div class="mtabs rv">
-      <div class="mt-tl" role="tablist" aria-label="회원 혜택">
-        <button type="button" role="tab" id="mt-a" aria-controls="mp-a" aria-selected="true">등급별 연회비와 의결권</button>
-        <button type="button" role="tab" id="mt-b" aria-controls="mp-b" aria-selected="false">등급별 혜택 자세히</button>
-      </div>
-      <div class="mp" id="mp-a" role="tabpanel" aria-labelledby="mt-a">
-        <div class="tbl"><table><thead><tr><th scope="col">가입 등급</th><th scope="col">연회비</th><th scope="col">총회 의결권</th><th scope="col">핵심 혜택</th></tr></thead><tbody><tr class="g"><th scope="row">개인 준회원</th><td class="fee-c" data-l="연회비">10만원</td><td data-l="총회 의결권">없음</td><td data-l="핵심 혜택">AI 뉴스레터, 포럼, AI 콘텐츠 상영회 초청, 현장 교류</td></tr><tr class="g"><th scope="row">개인 정회원</th><td class="fee-c" data-l="연회비">30만원</td><td data-l="총회 의결권">있음</td><td data-l="핵심 혜택">지정 무료 특강, 교육(법인, 교육원) 할인</td></tr><tr class="c"><th scope="row">기업 준회원</th><td class="fee-c" data-l="연회비">100만원</td><td data-l="총회 의결권">있음</td><td data-l="핵심 혜택">바우처 사업 및 정부지원 사업 우선 안내</td></tr><tr class="c"><th scope="row">기업 정회원</th><td class="fee-c" data-l="연회비">300만원</td><td data-l="총회 의결권">있음</td><td data-l="핵심 혜택">기업 AX 상담, 업무자동화, 정부지원사업 협업 및 지원</td></tr><tr class="p"><th scope="row">기업 프리미어 회원</th><td class="fee-c" data-l="연회비">1,000만원</td><td data-l="총회 의결권">있음</td><td data-l="핵심 혜택">맞춤형 AX 실행 워크숍, VIP 초청, 공동사업 우선 협의</td></tr></tbody></table></div>
-        <p class="mnote"><b>+</b><span><strong>총회 의결권</strong> 개인 정회원과 기업 준회원·기업 정회원·기업 프리미어 회원은 정관상 정회원으로서 총회 의결권을 행사합니다. 의결권 행사 절차는 정관에 따릅니다.</span></p>
-        <p class="mnote"><b>+</b><span><strong>혜택 포함</strong> 상위 회원은 하위 회원의 모든 혜택을 포함합니다.</span></p>
-      </div>
-      <div class="mp" id="mp-b" role="tabpanel" aria-labelledby="mt-b" hidden>
-        <div class="tbl"><table class="bt"><thead><tr><th scope="col">회원 등급</th><th scope="col">제공 혜택</th><th scope="col">이용 내용</th></tr></thead><tbody><tr class="g"><th scope="rowgroup" rowspan="3">개인 준회원</th><td class="bn">AI 소식과 자료</td><td>AI 도구, 기업 활용 사례, 교육·공모 소식을 정기 뉴스레터로 받아봅니다. 관련 영상과 인터뷰는 T-AINET TV를 통해 소개합니다.</td></tr><tr class="g"><td class="bn">포럼·상영회 초청</td><td>투모로우 포럼, 투모로우 AI 시네마 셀렉션 등 지정 프로그램의 초청 안내를 받고 관심 있는 행사에 신청할 수 있습니다.</td></tr><tr class="g"><td class="bn">현장 교류</td><td>AI 실무자, 창작자, 기업 관계자와 교류하고 상영회에서는 감독과의 대화(GV)를 통해 제작 과정과 사례를 접할 수 있습니다.</td></tr><tr class="g"><th scope="rowgroup" rowspan="3">개인 정회원</th><td class="bn">정회원 지정 무료 특강 연 2회</td><td>생성형 AI 활용, 업무자동화, AI 콘텐츠 기획 등 개설된 지정 특강 중 관심 있는 강의를 선택할 수 있습니다.</td></tr><tr class="g"><td class="bn">행사 및 교육 우대</td><td>AI 이노베이션 갈라, AI 퓨처 서밋 등 주요 행사의 회원 배정석을 우선 신청하고 지정 유료 교육·워크숍은 회원가로 이용할 수 있습니다.</td></tr><tr class="g"><td class="bn">프로젝트 참여</td><td>위원회 활동, 포럼·상영회 운영, T-AINET TV 콘텐츠 기획 등 공개 모집하는 활동에 지원할 수 있습니다.</td></tr><tr class="c"><th scope="rowgroup" rowspan="3">기업 준회원</th><td class="bn">기업 AI 정보 및 지원사업 정보 공유</td><td>기업 내 지정 담당자에게 AI 정책, 기업 활용 사례, 교육 일정과 공개 지원사업 정보를 제공합니다.</td></tr><tr class="c"><td class="bn">공식 행사 2인 초청</td><td>지정 행사에 기업당 2인까지 초청합니다. 경영진과 실무자가 함께 참석해 AI 도입 전략과 현장 사례를 공유해 드립니다.</td></tr><tr class="c"><td class="bn">비즈니스 기술 교류</td><td>행사에서 AI 기술기업, 교육·연구기관, 콘텐츠 제작사와 교류하며 도입 경험을 듣고 협력 가능성을 논의할 수 있습니다.</td></tr><tr class="c"><th scope="rowgroup" rowspan="3">기업 정회원</th><td class="bn">AX 기초상담</td><td>반복 업무, 문서 관리, 고객 응대 등 AI 전환(AX)을 시도할 업무를 함께 찾습니다. 상담 후 실행 단계를 요약해 드립니다.</td></tr><tr class="c"><td class="bn">임직원 교육 우대</td><td>경영진과 실무 관리자의 역할에 맞는 AI 교육을 안내하고, 지정 과정에 우선 신청 또는 기업 회원가 혜택을 제공합니다.</td></tr><tr class="c"><td class="bn">정부 지원사업 협업</td><td>기업의 업종과 도입 과제에 맞는 정부 지원사업 공동진행 및 협업을 통하여 정회원 기업을 지원합니다.</td></tr><tr class="p"><th scope="rowgroup" rowspan="5">기업 프리미어 회원</th><td class="bn">AX 실행계획과 점검</td><td>연 1회 맞춤형 과제 발굴 미팅으로 우선순위, 담당 부서, 시범 적용 범위와 성과 지표를 정리합니다.</td></tr><tr class="p"><td class="bn">맞춤 워크숍 및 맞춤교육</td><td>품질보고서 작성, 사내 문서 검색, 고객 문의 분류, 홍보 콘텐츠 제작 등 기업이 선택한 업무를 중심으로 임직원 워크숍 및 맞춤교육을 지원, 구성합니다.</td></tr><tr class="p"><td class="bn">공동 프로젝트 우선 협의</td><td>연구기관, AI 기술기업, 콘텐츠 제작사와 공동연구, 시범 적용, 교육과정 또는 콘텐츠 공동 제작의 추진 가능성을 우선 검토합니다.</td></tr><tr class="p"><td class="bn">VIP 초청과 기업 소개</td><td>지정 행사에 대표 또는 임원을 VIP로 초청하고 법인 홈페이지에 기업 로고·소개문·링크를 게재합니다. 우수 사례는 행사 발표나 T-AINET TV 인터뷰를 협의할 수 있습니다.</td></tr><tr class="p"><td class="bn">협력기관 미팅 주선</td><td>기업의 실행과제에 맞는 정부·지자체 사업을 살피고, 공동 추진 조건이 맞는 경우 연구기관·지원기관·협력기업과의 미팅을 주선합니다.</td></tr></tbody></table></div>
-        <p class="mnote"><b>+</b><span><strong>혜택 이용 안내</strong> 행사 초청과 교육 우대는 프로그램별 좌석, 참가비와 신청 조건에 따릅니다. 시범사업 구축·공동연구·콘텐츠 제작의 추진 범위와 비용은 별도로 협의합니다.</span></p>
-      </div>
+    <div class="mp rv">
+      <h3 class="mb-h">회원 등급별 연회비와 의결권</h3>
+      <div class="tbl"><table class="fv-t"><thead><tr><th scope="col">가입 등급</th><th scope="col">연회비</th><th scope="col">총회 의결권</th><th scope="col">핵심 혜택</th></tr></thead><tbody><tr class="g"><th scope="row">개인 준회원</th><td class="fee-c" data-l="연회비">10만 원</td><td class="vt-c" data-l="총회 의결권">없음</td><td data-l="핵심 혜택">AI 뉴스레터, 포럼, AI 콘텐츠 상영회 초청, 현장 교류</td></tr><tr class="g full"><th scope="row">개인 정회원</th><td class="fee-c" data-l="연회비">30만 원</td><td class="vt-c" data-l="총회 의결권">있음</td><td data-l="핵심 혜택">지정 무료 특강, 교육(법인, 교육원) 할인</td></tr><tr class="c"><th scope="row">기업 준회원</th><td class="fee-c" data-l="연회비">100만 원</td><td class="vt-c" data-l="총회 의결권">있음</td><td data-l="핵심 혜택">바우처 사업 및 정부지원 사업 우선 안내</td></tr><tr class="c full"><th scope="row">기업 정회원</th><td class="fee-c" data-l="연회비">300만 원</td><td class="vt-c" data-l="총회 의결권">있음</td><td data-l="핵심 혜택">기업 AX 상담, 업무자동화, 정부지원사업 협업 및 지원</td></tr><tr class="p"><th scope="row">기업 프리미어 회원</th><td class="fee-c" data-l="연회비">1,000만 원</td><td class="vt-c" data-l="총회 의결권">있음</td><td data-l="핵심 혜택">맞춤형 AX 실행 워크숍, VIP 초청, 공동사업 우선 협의</td></tr></tbody></table></div>
+      <p class="mnote"><b>+</b><span><strong>총회 의결권</strong> 개인 정회원과 기업 준회원·기업 정회원·기업 프리미어 회원은 정관상 정회원으로서 총회 의결권을 행사합니다. 의결권 행사 절차는 정관에 따릅니다. 또한 상위회원은 하위 회원의 모든 혜택을 포함합니다.</span></p>
+    </div>
+    <div class="mp rv">
+      <h3 class="mb-h">개인 회원 혜택</h3>
+      <p class="mp-in">개인 정회원에게는 앞선 준회원 등급의 혜택이 포함됩니다. 정회원은 모든 등급에서 정관상 정회원으로서 총회 의결권을 행사합니다.</p>
+      <div class="tbl"><table class="bv-t"><thead><tr><th scope="col">회원 등급</th><th scope="col">제공 혜택</th><th scope="col">이용 내용</th></tr></thead><tbody><tr class="g"><th scope="rowgroup" rowspan="3">개인 준회원</th><td class="bv-n">AI 소식과 자료</td><td>AI 도구, 기업 활용 사례, 교육·공모 소식을 정기 뉴스레터로 받아봅니다. 관련 영상과 인터뷰는 T-AINET TV를 통해 소개합니다.</td></tr><tr class="g"><td class="bv-n">포럼·상영회 초청</td><td>투모로우 포럼, 투모로우 AI 시네마 셀렉션 등 지정 프로그램의 초청 안내를 받고 관심 있는 행사에 신청할 수 있습니다.</td></tr><tr class="g"><td class="bv-n">현장 교류</td><td>AI 실무자, 창작자, 기업 관계자와 교류하고 상영회에서는 감독과의 대화(GV)를 통해 제작 과정과 사례를 접할 수 있습니다.</td></tr></tbody><tbody><tr class="g full"><th scope="rowgroup" rowspan="3">개인 정회원</th><td class="bv-n">정회원 지정 무료 특강 연 2회</td><td>생성형 AI 활용, 업무자동화, AI 콘텐츠 기획 등 개설된 지정 특강 중 관심 있는 강의를 선택할 수 있습니다.</td></tr><tr class="g full"><td class="bv-n">행사 및 교육 우대</td><td>AI 이노베이션 갈라, AI 퓨처 서밋 등 주요 행사의 회원 배정석을 우선 신청하고 지정 유료 교육·워크숍은 회원가로 이용할 수 있습니다.</td></tr><tr class="g full"><td class="bv-n">프로젝트 참여</td><td>위원회 활동, 포럼·상영회 운영, T-AINET TV 콘텐츠 기획 등 공개 모집하는 활동에 지원할 수 있습니다.</td></tr></tbody></table></div>
+    </div>
+    <div class="mp rv">
+      <h3 class="mb-h">기업 회원 혜택</h3>
+      <p class="mp-in">기업 정회원과 기업 프리미어 회원에게는 앞선 등급의 혜택이 포함됩니다. 기업 회원은 모든 등급에서 정관상 정회원으로서 총회 의결권을 행사합니다.</p>
+      <div class="tbl"><table class="bv-t"><thead><tr><th scope="col">회원 등급</th><th scope="col">제공 혜택</th><th scope="col">이용 내용</th></tr></thead><tbody><tr class="c"><th scope="rowgroup" rowspan="3">기업 준회원</th><td class="bv-n">기업 AI 정보 및 지원사업 정보 공유</td><td>기업 내 지정 담당자에게 AI 정책, 기업 활용 사례, 교육 일정과 공개 지원사업 정보를 제공합니다.</td></tr><tr class="c"><td class="bv-n">공식 행사 2인 초청</td><td>지정 행사에 기업당 2인까지 초청합니다. 경영진과 실무자가 함께 참석해 AI 도입 전략과 현장 사례를 공유해 드립니다.</td></tr><tr class="c"><td class="bv-n">비즈니스 기술 교류</td><td>행사에서 AI 기술기업, 교육·연구기관, 콘텐츠 제작사와 교류하며 도입 경험을 듣고 협력 가능성을 논의할 수 있습니다.</td></tr></tbody><tbody><tr class="c full"><th scope="rowgroup" rowspan="3">기업 정회원</th><td class="bv-n">AX 기초상담</td><td>반복 업무, 문서 관리, 고객 응대 등 AI 전환(AX)을 시도할 업무를 함께 찾습니다. 상담 후 실행 단계를 요약해 드립니다.</td></tr><tr class="c full"><td class="bv-n">임직원 교육 우대</td><td>경영진과 실무 관리자의 역할에 맞는 AI 교육을 안내하고, 지정 과정에 우선 신청 또는 기업 회원가 혜택을 제공합니다.</td></tr><tr class="c full"><td class="bv-n">정부 지원사업 협업</td><td>기업의 업종과 도입 과제에 맞는 정부 지원사업 공동진행 및 협업을 통하여 정회원 기업을 지원합니다.</td></tr></tbody><tbody><tr class="p"><th scope="rowgroup" rowspan="5">기업 프리미어 회원</th><td class="bv-n">AX 실행계획과 점검</td><td>연 1회 맞춤형 과제 발굴 미팅으로 우선순위, 담당 부서, 시범 적용 범위와 성과 지표를 정리합니다.</td></tr><tr class="p"><td class="bv-n">맞춤 워크숍 및 맞춤교육</td><td>품질보고서 작성, 사내 문서 검색, 고객 문의 분류, 홍보 콘텐츠 제작 등 기업이 선택한 업무를 중심으로 임직원 워크숍 및 맞춤교육을 지원, 구성합니다.</td></tr><tr class="p"><td class="bv-n">공동 프로젝트 우선 협의</td><td>연구기관, AI 기술기업, 콘텐츠 제작사와 공동연구, 시범 적용, 교육과정 또는 콘텐츠 공동 제작의 추진 가능성을 우선 검토합니다.</td></tr><tr class="p"><td class="bv-n">VIP 초청과 기업 소개</td><td>지정 행사에 대표 또는 임원을 VIP로 초청하고 법인 홈페이지에 기업 로고·소개문·링크를 게재합니다. 우수 사례는 행사 발표나 T-AINET TV 인터뷰를 협의할 수 있습니다.</td></tr><tr class="p"><td class="bv-n">협력기관 미팅 주선</td><td>기업의 실행과제에 맞는 정부·지자체 사업을 살피고, 공동 추진 조건이 맞는 경우 연구기관·지원기관·협력기업과의 미팅을 주선합니다.</td></tr></tbody></table></div>
+      <p class="mnote"><b>+</b><span><strong>혜택 이용 안내</strong> 행사 초청과 교육 우대는 프로그램별 좌석, 참가비와 신청 조건에 따릅니다. 시범사업 구축·공동연구·콘텐츠 제작의 추진 범위와 비용은 별도로 협의합니다.</span></p>
     </div>
     <div class="mcta rv"><a class="pt-go" href="#join">회원 가입 신청 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
   </div>
@@ -1566,11 +1566,11 @@ html.lp-on{overflow:hidden}
           <select id="f-type" name="interest" required>
             <option value="" selected disabled>선택해 주세요</option>
             <optgroup label="회원 가입 신청">
-            <option>회원 가입 · 개인 준회원 10만원</option>
-            <option>회원 가입 · 개인 정회원 30만원</option>
-            <option>회원 가입 · 기업 준회원 100만원</option>
-            <option>회원 가입 · 기업 정회원 300만원</option>
-            <option>회원 가입 · 기업 프리미어 1,000만원</option>
+            <option>회원 가입 · 개인 준회원 10만 원</option>
+            <option>회원 가입 · 개인 정회원 30만 원</option>
+            <option>회원 가입 · 기업 준회원 100만 원</option>
+            <option>회원 가입 · 기업 정회원 300만 원</option>
+            <option>회원 가입 · 기업 프리미어 1,000만 원</option>
             </optgroup>
             <optgroup label="문의">
             <option>운영위원회</option>
@@ -1600,11 +1600,11 @@ html.lp-on{overflow:hidden}
   <div class="sp-sheet mp-sheet" tabindex="-1">
     <div class="sp-bar"><p class="sp-crumb">MEMBERSHIP <span>›</span> 개인회원</p><button class="sp-x" type="button" aria-label="닫기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
     <div class="sp-body">
-      <header class="mph g"><span class="mb-bd">준</span><div><p class="vt">개인회원</p><h2 id="m-g1-t">개인 준회원</h2><p class="mpc">총회 의결권 없음</p></div><p class="mpf"><small>연회비</small><b>10만원</b></p></header>
+      <header class="mph g"><span class="mb-bd">준</span><div><p class="vt">개인회원</p><h2 id="m-g1-t">개인 준회원</h2><p class="mpc">총회 의결권 없음</p></div><p class="mpf"><small>연회비</small><b>10만 원</b></p></header>
       <div class="blk"><h4>제공 혜택</h4><ul class="mpben"><li><strong>AI 소식과 자료</strong><span>AI 도구, 기업 활용 사례, 교육·공모 소식을 정기 뉴스레터로 받아봅니다. 관련 영상과 인터뷰는 T-AINET TV를 통해 소개합니다.</span></li><li><strong>포럼·상영회 초청</strong><span>투모로우 포럼, 투모로우 AI 시네마 셀렉션 등 지정 프로그램의 초청 안내를 받고 관심 있는 행사에 신청할 수 있습니다.</span></li><li><strong>현장 교류</strong><span>AI 실무자, 창작자, 기업 관계자와 교류하고 상영회에서는 감독과의 대화(GV)를 통해 제작 과정과 사례를 접할 수 있습니다.</span></li></ul></div>
       
       <p class="mpnote"><b>+</b><span><strong>이용 안내</strong> 행사 초청과 교육 우대는 프로그램별 좌석, 참가비와 신청 조건에 따릅니다. 시범사업 구축·공동연구·콘텐츠 제작의 추진 범위와 비용은 별도로 협의합니다.</span></p>
-      <div class="sp-end"><a class="sp-back" href="#join" data-close data-grade="회원 가입 · 개인 준회원 10만원">이 등급으로 가입 신청</a></div>
+      <div class="sp-end"><a class="sp-back" href="#join" data-close data-grade="회원 가입 · 개인 준회원 10만 원">이 등급으로 가입 신청</a></div>
     </div>
   </div>
 </div>
@@ -1612,11 +1612,11 @@ html.lp-on{overflow:hidden}
   <div class="sp-sheet mp-sheet" tabindex="-1">
     <div class="sp-bar"><p class="sp-crumb">MEMBERSHIP <span>›</span> 개인회원</p><button class="sp-x" type="button" aria-label="닫기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
     <div class="sp-body">
-      <header class="mph g"><span class="mb-bd">정</span><div><p class="vt">개인회원</p><h2 id="m-g2-t">개인 정회원</h2><p class="mpc">총회 의결권 있음</p></div><p class="mpf"><small>연회비</small><b>30만원</b></p></header>
+      <header class="mph g"><span class="mb-bd">정</span><div><p class="vt">개인회원</p><h2 id="m-g2-t">개인 정회원</h2><p class="mpc">총회 의결권 있음</p></div><p class="mpf"><small>연회비</small><b>30만 원</b></p></header>
       <div class="blk"><h4>제공 혜택</h4><ul class="mpben"><li><strong>정회원 지정 무료 특강 연 2회</strong><span>생성형 AI 활용, 업무자동화, AI 콘텐츠 기획 등 개설된 지정 특강 중 관심 있는 강의를 선택할 수 있습니다.</span></li><li><strong>행사 및 교육 우대</strong><span>AI 이노베이션 갈라, AI 퓨처 서밋 등 주요 행사의 회원 배정석을 우선 신청하고 지정 유료 교육·워크숍은 회원가로 이용할 수 있습니다.</span></li><li><strong>프로젝트 참여</strong><span>위원회 활동, 포럼·상영회 운영, T-AINET TV 콘텐츠 기획 등 공개 모집하는 활동에 지원할 수 있습니다.</span></li></ul></div>
       <p class="mpnote"><b>+</b><span><strong>하위 등급 혜택 포함</strong> 개인 준회원의 혜택을 모두 포함합니다.</span></p>
       <p class="mpnote"><b>+</b><span><strong>이용 안내</strong> 행사 초청과 교육 우대는 프로그램별 좌석, 참가비와 신청 조건에 따릅니다. 시범사업 구축·공동연구·콘텐츠 제작의 추진 범위와 비용은 별도로 협의합니다.</span></p>
-      <div class="sp-end"><a class="sp-back" href="#join" data-close data-grade="회원 가입 · 개인 정회원 30만원">이 등급으로 가입 신청</a></div>
+      <div class="sp-end"><a class="sp-back" href="#join" data-close data-grade="회원 가입 · 개인 정회원 30만 원">이 등급으로 가입 신청</a></div>
     </div>
   </div>
 </div>
@@ -1624,11 +1624,11 @@ html.lp-on{overflow:hidden}
   <div class="sp-sheet mp-sheet" tabindex="-1">
     <div class="sp-bar"><p class="sp-crumb">MEMBERSHIP <span>›</span> 기업회원</p><button class="sp-x" type="button" aria-label="닫기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
     <div class="sp-body">
-      <header class="mph c"><span class="mb-bd">준</span><div><p class="vt">기업회원</p><h2 id="m-c1-t">기업 준회원</h2><p class="mpc">총회 의결권 있음</p></div><p class="mpf"><small>연회비</small><b>100만원</b></p></header>
+      <header class="mph c"><span class="mb-bd">준</span><div><p class="vt">기업회원</p><h2 id="m-c1-t">기업 준회원</h2><p class="mpc">총회 의결권 있음</p></div><p class="mpf"><small>연회비</small><b>100만 원</b></p></header>
       <div class="blk"><h4>제공 혜택</h4><ul class="mpben"><li><strong>기업 AI 정보 및 지원사업 정보 공유</strong><span>기업 내 지정 담당자에게 AI 정책, 기업 활용 사례, 교육 일정과 공개 지원사업 정보를 제공합니다.</span></li><li><strong>공식 행사 2인 초청</strong><span>지정 행사에 기업당 2인까지 초청합니다. 경영진과 실무자가 함께 참석해 AI 도입 전략과 현장 사례를 공유해 드립니다.</span></li><li><strong>비즈니스 기술 교류</strong><span>행사에서 AI 기술기업, 교육·연구기관, 콘텐츠 제작사와 교류하며 도입 경험을 듣고 협력 가능성을 논의할 수 있습니다.</span></li></ul></div>
       
       <p class="mpnote"><b>+</b><span><strong>이용 안내</strong> 행사 초청과 교육 우대는 프로그램별 좌석, 참가비와 신청 조건에 따릅니다. 시범사업 구축·공동연구·콘텐츠 제작의 추진 범위와 비용은 별도로 협의합니다.</span></p>
-      <div class="sp-end"><a class="sp-back" href="#join" data-close data-grade="회원 가입 · 기업 준회원 100만원">이 등급으로 가입 신청</a></div>
+      <div class="sp-end"><a class="sp-back" href="#join" data-close data-grade="회원 가입 · 기업 준회원 100만 원">이 등급으로 가입 신청</a></div>
     </div>
   </div>
 </div>
@@ -1636,11 +1636,11 @@ html.lp-on{overflow:hidden}
   <div class="sp-sheet mp-sheet" tabindex="-1">
     <div class="sp-bar"><p class="sp-crumb">MEMBERSHIP <span>›</span> 기업회원</p><button class="sp-x" type="button" aria-label="닫기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
     <div class="sp-body">
-      <header class="mph c"><span class="mb-bd">정</span><div><p class="vt">기업회원</p><h2 id="m-c2-t">기업 정회원</h2><p class="mpc">총회 의결권 있음</p></div><p class="mpf"><small>연회비</small><b>300만원</b></p></header>
+      <header class="mph c"><span class="mb-bd">정</span><div><p class="vt">기업회원</p><h2 id="m-c2-t">기업 정회원</h2><p class="mpc">총회 의결권 있음</p></div><p class="mpf"><small>연회비</small><b>300만 원</b></p></header>
       <div class="blk"><h4>제공 혜택</h4><ul class="mpben"><li><strong>AX 기초상담</strong><span>반복 업무, 문서 관리, 고객 응대 등 AI 전환(AX)을 시도할 업무를 함께 찾습니다. 상담 후 실행 단계를 요약해 드립니다.</span></li><li><strong>임직원 교육 우대</strong><span>경영진과 실무 관리자의 역할에 맞는 AI 교육을 안내하고, 지정 과정에 우선 신청 또는 기업 회원가 혜택을 제공합니다.</span></li><li><strong>정부 지원사업 협업</strong><span>기업의 업종과 도입 과제에 맞는 정부 지원사업 공동진행 및 협업을 통하여 정회원 기업을 지원합니다.</span></li></ul></div>
       <p class="mpnote"><b>+</b><span><strong>하위 등급 혜택 포함</strong> 기업 준회원 등 하위 회원의 혜택을 모두 포함합니다.</span></p>
       <p class="mpnote"><b>+</b><span><strong>이용 안내</strong> 행사 초청과 교육 우대는 프로그램별 좌석, 참가비와 신청 조건에 따릅니다. 시범사업 구축·공동연구·콘텐츠 제작의 추진 범위와 비용은 별도로 협의합니다.</span></p>
-      <div class="sp-end"><a class="sp-back" href="#join" data-close data-grade="회원 가입 · 기업 정회원 300만원">이 등급으로 가입 신청</a></div>
+      <div class="sp-end"><a class="sp-back" href="#join" data-close data-grade="회원 가입 · 기업 정회원 300만 원">이 등급으로 가입 신청</a></div>
     </div>
   </div>
 </div>
@@ -1648,11 +1648,11 @@ html.lp-on{overflow:hidden}
   <div class="sp-sheet mp-sheet" tabindex="-1">
     <div class="sp-bar"><p class="sp-crumb">MEMBERSHIP <span>›</span> 기업회원</p><button class="sp-x" type="button" aria-label="닫기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
     <div class="sp-body">
-      <header class="mph p"><span class="mb-bd">P</span><div><p class="vt">기업회원</p><h2 id="m-p-t">기업 프리미어 회원</h2><p class="mpc">총회 의결권 있음</p></div><p class="mpf"><small>연회비</small><b>1,000만원</b></p></header>
+      <header class="mph p"><span class="mb-bd">P</span><div><p class="vt">기업회원</p><h2 id="m-p-t">기업 프리미어 회원</h2><p class="mpc">총회 의결권 있음</p></div><p class="mpf"><small>연회비</small><b>1,000만 원</b></p></header>
       <div class="blk"><h4>제공 혜택</h4><ul class="mpben"><li><strong>AX 실행계획과 점검</strong><span>연 1회 맞춤형 과제 발굴 미팅으로 우선순위, 담당 부서, 시범 적용 범위와 성과 지표를 정리합니다.</span></li><li><strong>맞춤 워크숍 및 맞춤교육</strong><span>품질보고서 작성, 사내 문서 검색, 고객 문의 분류, 홍보 콘텐츠 제작 등 기업이 선택한 업무를 중심으로 임직원 워크숍 및 맞춤교육을 지원, 구성합니다.</span></li><li><strong>공동 프로젝트 우선 협의</strong><span>연구기관, AI 기술기업, 콘텐츠 제작사와 공동연구, 시범 적용, 교육과정 또는 콘텐츠 공동 제작의 추진 가능성을 우선 검토합니다.</span></li><li><strong>VIP 초청과 기업 소개</strong><span>지정 행사에 대표 또는 임원을 VIP로 초청하고 법인 홈페이지에 기업 로고·소개문·링크를 게재합니다. 우수 사례는 행사 발표나 T-AINET TV 인터뷰를 협의할 수 있습니다.</span></li><li><strong>협력기관 미팅 주선</strong><span>기업의 실행과제에 맞는 정부·지자체 사업을 살피고, 공동 추진 조건이 맞는 경우 연구기관·지원기관·협력기업과의 미팅을 주선합니다.</span></li></ul></div>
       <p class="mpnote"><b>+</b><span><strong>하위 등급 혜택 포함</strong> 기업 정회원 등 하위 회원의 혜택을 모두 포함합니다.</span></p>
       <p class="mpnote"><b>+</b><span><strong>이용 안내</strong> 행사 초청과 교육 우대는 프로그램별 좌석, 참가비와 신청 조건에 따릅니다. 시범사업 구축·공동연구·콘텐츠 제작의 추진 범위와 비용은 별도로 협의합니다.</span></p>
-      <div class="sp-end"><a class="sp-back" href="#join" data-close data-grade="회원 가입 · 기업 프리미어 1,000만원">이 등급으로 가입 신청</a></div>
+      <div class="sp-end"><a class="sp-back" href="#join" data-close data-grade="회원 가입 · 기업 프리미어 1,000만 원">이 등급으로 가입 신청</a></div>
     </div>
   </div>
 </div>
@@ -1977,13 +1977,6 @@ doc.addEventListener('click',function(e){var a=e.target.closest('a[data-close]')
 (function(){if(!('IntersectionObserver' in window))return;var as={};[].forEach.call(doc.querySelectorAll('.nav a'),function(a){as[a.getAttribute('href').slice(1)]=a});
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){for(var k in as)as[k].classList.remove('cur');var a=as[e.target.id];if(a)a.classList.add('cur')}})},{rootMargin:'-45% 0px -50% 0px'});
 Object.keys(as).forEach(function(id){var s=doc.getElementById(id);if(s)io.observe(s)})})();
-
-/* ── 회원제 탭 ── */
-(function(){
-  var tabs=[].slice.call(doc.querySelectorAll('.mt-tl [role=tab]'));
-  function sel(b){tabs.forEach(function(x){var on=x===b;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;doc.getElementById(x.getAttribute('aria-controls')).hidden=!on})}
-  tabs.forEach(function(b,i){b.addEventListener('click',function(){sel(b)});b.addEventListener('keydown',function(e){var k=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(k){var n=tabs[(i+k+tabs.length)%tabs.length];sel(n);n.focus()}})});
-})();
 
 /* ── 스크롤 리빌 ─────────────────────────────────────── */
 var rv=doc.querySelectorAll('.rv'), road=doc.getElementById('road');
