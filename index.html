@@ -752,16 +752,19 @@ noscript style{display:none}
 @media(max-width:860px){.sx-hero{padding-bottom:0}.sx-card{position:relative;right:auto;bottom:auto;width:auto;margin:-48px 14px 0}.sx-items{grid-template-columns:1fr 1fr}}
 @media(max-width:520px){.sx-items{grid-template-columns:1fr}}
 /* ── 회원제 ── */
-.member{background:#E2ECEB}
-.mb-en{margin-top:-6px;font-family:var(--of);font-weight:600;font-size:13px;letter-spacing:.12em;color:#B07D22}
+/* 회원제: 회원가입 세트 PDF와 같은 색. 이 안에서만 공용 색 이름을 바꿔 쓴다 */
+.member,.mpop{--ink:#253027;--ink-2:#4A5446;--line:#CCD2C5;--res:#67774B;--res-d:#4F5D3A;--pub:#4F5D3A;--pub-d:#4F5D3A;color:var(--ink)}
+.member{background:#F7F9F3}
+.mb-en{margin-top:-6px;font-family:var(--of);font-weight:600;font-size:13px;letter-spacing:.12em;color:var(--res-d)}
 .member h2{margin-top:6px}
-.member .g{--mc:var(--res);--mcd:var(--res-d);--mt:var(--tint-res)}
-.member .c{--mc:var(--pub);--mcd:var(--pub-d);--mt:var(--tint-pub)}
-.member .p{--mc:#C08A2B;--mcd:#8E6214;--mt:#FBF3E4}
+.member .g,.mpop .g{--mc:#67774B;--mcd:#4F5D3A;--mt:#F0F3E9}
+.member .c,.mpop .c{--mc:#4F5D3A;--mcd:#4F5D3A;--mt:#EEF2E7}
+.member .p,.mpop .p{--mc:#96692B;--mcd:#4F5D3A;--mt:#F2E7CE}
+.member .g.full,.member [data-page=m-g2]{--mt:#E4EBD7}.member .c.full,.member [data-page=m-c2]{--mt:#DFE7D0}
 .mb-bd{flex:none;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:16px;color:#fff;background-color:var(--mc)}
-.mtree{margin-top:clamp(28px,4vw,44px);display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto;column-gap:clamp(20px,4vw,56px);row-gap:16px;align-items:center;background:#fff;border:1px solid #D3E0DF;border-radius:28px;padding:clamp(20px,3vw,36px);position:relative}
-.mt-root{grid-row:1/3;align-self:center;padding:18px 26px;border-radius:18px;background:var(--ink);color:#fff;font-size:clamp(17px,1vw + 13px,21px);position:relative}
-.mt-root::after{content:"";position:absolute;left:100%;top:50%;width:clamp(20px,4vw,56px);border-top:2px solid #C9D7D6}
+.mtree{margin-top:clamp(28px,4vw,44px);display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto;column-gap:clamp(20px,4vw,56px);row-gap:16px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:28px;padding:clamp(20px,3vw,36px);position:relative}
+.mt-root{grid-row:1/3;align-self:center;padding:18px 26px;border-radius:18px;background:var(--res-d);color:#fff;font-size:clamp(17px,1vw + 13px,21px);position:relative}
+.mt-root::after{content:"";position:absolute;left:100%;top:50%;width:clamp(20px,4vw,56px);border-top:2px solid var(--line)}
 .mt-br{display:grid;grid-template-columns:clamp(96px,10vw,130px) 1fr;gap:16px;align-items:center;position:relative}
 .mt-h{padding:12px 10px;border-radius:14px;text-align:center;font-weight:700;color:#fff;background:var(--mc)}
 .mt-br ul{display:grid;gap:8px}
@@ -769,24 +772,24 @@ noscript style{display:none}
 .mt-leaf .mb-bd{width:32px;height:32px;font-size:14px}
 .mt-leaf strong{display:block;font-size:15.5px;color:var(--ink)}
 .mt-leaf em{display:block;font-style:normal;font-size:13.5px;color:var(--ink-2)}
-.mlink{margin-top:16px;background:#fff;border:1px solid #D3E0DF;border-radius:24px;padding:clamp(18px,2.4vw,26px)}
+.mlink{margin-top:16px;background:#fff;border:1px solid var(--line);border-radius:24px;padding:clamp(18px,2.4vw,26px)}
 .mlink p{font-size:14px;font-weight:700;color:var(--res-d)}
 .mlink ul{margin-top:12px;display:flex;flex-wrap:wrap;gap:8px}
-.mlink li{font-size:14px;padding:8px 16px;border-radius:99px;border:1px solid #C9DCDB;background:#F6FAFA;color:var(--ink)}
-.mb-h{margin-top:clamp(40px,5vw,64px);font-size:clamp(20px,1vw + 15px,27px)}
+.mlink li{font-size:14px;padding:8px 16px;border-radius:99px;border:1px solid var(--line);background:#F7F9F3;color:var(--ink)}
+.mb-h{color:var(--res-d);margin-top:clamp(40px,5vw,64px);font-size:clamp(20px,1vw + 15px,27px)}
 .fees{margin-top:18px;display:grid;grid-template-columns:2fr 3fr;gap:clamp(12px,2vw,20px)}
 .fg-h{display:inline-block;font-size:13px;font-weight:700;color:#fff;background:var(--mc);border-radius:99px;padding:5px 14px}
 .fg ul{margin-top:12px;display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:10px}
-.fee{display:grid;justify-items:center;text-align:center;gap:6px;background:#fff;border:1px solid #D3E0DF;border-radius:22px;padding:22px 12px}
+.fee{display:grid;justify-items:center;text-align:center;gap:6px;background:#fff;border:1px solid var(--line);border-radius:22px;padding:22px 12px}
 .fee strong{font-size:16px;color:var(--ink)}
 .fee .amt{font-size:clamp(22px,1.4vw + 14px,30px);font-weight:700;color:var(--mcd);letter-spacing:-.02em}
 .fee .fd{font-size:13.5px;color:var(--ink-2);line-height:1.45}
 .fee.p{background:var(--mt);border:2px solid var(--mc)}
-.mnote{margin-top:14px;display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid #E7D3AE;border-radius:18px;padding:16px 18px;font-size:14.5px;color:var(--ink-2);line-height:1.6}
-.mnote b{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:#C08A2B;color:#fff}
+.mnote{margin-top:14px;display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid #E2D2AE;border-radius:18px;padding:16px 18px;font-size:14.5px;color:var(--ink-2);line-height:1.6}
+.mnote b{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:#96692B;color:#fff}
 .mnote strong{color:var(--ink);margin-right:6px}
 .mp .tbl{margin-top:16px}.mp-in{margin-top:10px;font-size:clamp(15px,.3vw + 14px,17px);color:var(--ink-2);line-height:1.7;word-break:keep-all}
-.tbl{overflow-x:auto;border-radius:20px;border:1px solid #D3E0DF;background:#fff}
+.tbl{overflow-x:auto;border-radius:20px;border:1px solid var(--line);background:#fff}
 .tbl table{width:100%;min-width:560px;border-collapse:collapse;font-size:clamp(14px,.3vw + 13px,15.5px)}
 .tbl th,.tbl td{padding:14px 16px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.55}
 .tbl thead th{background:var(--ink);color:#fff;font-weight:700;font-size:14px}
@@ -795,8 +798,11 @@ noscript style{display:none}
 .tbl .fee-c{white-space:nowrap;font-weight:700;color:var(--ink)}
 .mp .tbl table{font-size:clamp(15px,.25vw + 14px,17px)}.mp .tbl thead th{font-size:inherit}
 .mp .tbl th,.mp .tbl td{vertical-align:middle;word-break:keep-all}.mp .tbl th+td,.mp .tbl td+td,.mp .tbl thead th+th{border-left:1px solid var(--line)}
-.mp .tbl tbody th{background:var(--mt);text-align:center;white-space:normal;border-bottom-color:#fff}.mp .tbl tr.full th{background:color-mix(in srgb,var(--mc) 20%,#fff)}
-.mp .bv-t thead th:first-child,.mp .fv-t .fee-c,.mp .fv-t .vt-c,.mp .fv-t thead th:nth-child(-n+3){text-align:center}
+.mp .tbl thead th{background:var(--res-d)}.mp .tbl tbody th{background:var(--mt);text-align:center;white-space:normal}.mp .fv-t th:first-child{text-align:left}
+.mp .fv-t tr:nth-child(even) td,.mp .bv-t tbody:nth-of-type(odd) tr:nth-child(even) td,.mp .bv-t tbody:nth-of-type(even) tr:nth-child(odd) td{background:#F7F9F3}
+.mp .tbl .fee-c,.mp .vt-c{color:var(--res-d)}.mp .vt-c.no{color:#72786B}
+.mp .mnote{border:0;background:none;padding:0;border-radius:0}.mp .mnote b{display:none}
+.mp .bv-t thead th:first-child,.mp .fv-t .fee-c,.mp .fv-t .vt-c,.mp .fv-t thead th:nth-child(2),.mp .fv-t thead th:nth-child(3){text-align:center}
 .mp .bv-t tbody+tbody td,.mp .bv-t tbody+tbody th{border-top:1px solid var(--line)}.mp .bv-t tbody:not(:last-child) tr:last-child>*{border-bottom:0}
 .mcta{margin-top:clamp(28px,4vw,40px);display:flex;justify-content:center}
 .mcta .pt-go{text-decoration:none;padding:14px 26px;font-size:15px}
@@ -833,19 +839,19 @@ noscript style{display:none}
 .mpben{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
 .mpben li{position:relative;padding:14px 16px 14px 44px;border-radius:16px;background:#fff;border:1px solid var(--line);font-size:15px;line-height:1.5;color:var(--ink)}
 .mpben li::before{content:"";position:absolute;left:14px;top:15px;width:20px;height:20px;border-radius:50%;background:var(--res) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/12px no-repeat}
-#m-p .mpben li::before{background-color:#C08A2B}
+#m-p .mpben li::before{background-color:#96692B}
 .mpben li strong{display:block}.mpben li span{display:block;margin-top:4px;font-size:14.5px;color:var(--ink-2);line-height:1.6}
-.mp .bv-t th:first-child,.mp .fv-t th:first-child{width:11em}.mp .bv-t .bv-n{font-weight:700;color:var(--mcd);width:15em}
+.mp .bv-t th:first-child,.mp .fv-t th:first-child{width:11em}.mp .bv-t .bv-n{font-weight:700;color:var(--ink);width:15em}
 @media(max-width:700px){.mp .tbl table,.mp .tbl tbody,.mp .tbl tr,.mp .tbl tbody th,.mp .tbl td,.mp .bv-t .bv-n{display:block;width:auto;min-width:0}.mp .tbl thead{display:none}
   .mp .tbl tbody th,.mp .bv-t th:first-child,.mp .fv-t th:first-child{width:auto;border:0;padding:12px 16px;font-size:16.5px;text-align:left}
-  .mp .tbl td,.mp .tbl td+td,.mp .tbl th+td,.mp .bv-t tbody+tbody td,.mp .bv-t tbody+tbody th{border:0;text-align:left}.mp .tbl td{padding:8px 16px 0}.mp .tbl td.bv-n{padding-top:16px}.mp .tbl tr:last-child td:last-child,.mp .fv-t td:last-child{padding-bottom:18px}
+  .mp .tbl td,.mp .tbl td+td,.mp .tbl th+td,.mp .bv-t tbody+tbody td,.mp .bv-t tbody+tbody th{border:0;text-align:left}.mp .tbl td{padding:8px 16px 0}.mp .tbl td.bv-n{padding-top:16px}.mp .bv-t td:last-child{padding-bottom:16px}.mp .tbl tr:last-child td:last-child,.mp .fv-t td:last-child{padding-bottom:18px}
   .mp .fv-t td[data-l]{display:grid;grid-template-columns:6em 1fr;gap:8px;text-align:left}.mp .fv-t td[data-l]::before{content:attr(data-l);font-weight:400;color:var(--ink-2)}}
 .form{scroll-margin-top:90px;min-width:0}.join-grid>*,.info dd{min-width:0}.info dd{overflow-wrap:anywhere}@media(max-width:480px){.info .k{white-space:normal}}
-.mpnote{margin-top:16px;display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid #E7D3AE;border-radius:16px;padding:14px 16px;font-size:14.5px;color:var(--ink-2);line-height:1.6}
-.mpnote b{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:#C08A2B;color:#fff;font-size:14px}
+.mpnote{margin-top:16px;display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid #E2D2AE;border-radius:16px;padding:14px 16px;font-size:14.5px;color:var(--ink-2);line-height:1.6}
+.mpnote b{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:#96692B;color:#fff;font-size:14px}
 .mpnote strong{color:var(--ink);margin-right:6px}
 .sp.mpop .sp-back{text-decoration:none}
-.mpop .g{--mc:var(--res);--mcd:var(--res-d);--mt:var(--tint-res)}.mpop .c{--mc:var(--pub);--mcd:var(--pub-d);--mt:var(--tint-pub)}.mpop .p{--mc:#C08A2B;--mcd:#8E6214;--mt:#FBF3E4}
+.mpop .sp-sheet{background:#F7F9F3}.mpop .sp-bar{background:rgba(247,249,243,.92)}
 @media(max-width:600px){.mph{grid-template-columns:auto 1fr}.mpf{grid-column:1/-1;text-align:left;display:flex;align-items:baseline;gap:10px}}
 .gr-photo.has-photo .pt-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:30% 70%}
 .pt1 .pt-media.has-photo{height:auto;aspect-ratio:16/9;padding:0}
@@ -1490,7 +1496,7 @@ html.lp-on{overflow:hidden}
   <div class="wrap">
     <p class="eyebrow rv"><b>12</b>MEMBERSHIP · 회원제</p>
     <p class="mb-en rv">Membership &amp; Strategic Partnership Program</p>
-    <h2 class="rv">(사)내일의AI네트워크 <span class="k">회원제 운영체계</span></h2>
+    <h2 class="rv">(사)내일의AI네트워크 <span class="k">회원 혜택 안내</span></h2>
     <p class="lead rv">개인 회원에게는 AI를 배우고 교류하며 프로젝트에 참여할 기회를, 기업 회원에게는 AI 도입 과제를 찾고 교육·연구·사업 파트너를 만날 기회를 제공합니다.</p>
 
     <div class="mtree rv">
@@ -1509,8 +1515,8 @@ html.lp-on{overflow:hidden}
 
     <div class="mp rv">
       <h3 class="mb-h">회원 등급별 연회비와 의결권</h3>
-      <div class="tbl"><table class="fv-t"><thead><tr><th scope="col">가입 등급</th><th scope="col">연회비</th><th scope="col">총회 의결권</th><th scope="col">핵심 혜택</th></tr></thead><tbody><tr class="g"><th scope="row">개인 준회원</th><td class="fee-c" data-l="연회비">10만 원</td><td class="vt-c" data-l="총회 의결권">없음</td><td data-l="핵심 혜택">AI 뉴스레터, 포럼, AI 콘텐츠 상영회 초청, 현장 교류</td></tr><tr class="g full"><th scope="row">개인 정회원</th><td class="fee-c" data-l="연회비">30만 원</td><td class="vt-c" data-l="총회 의결권">있음</td><td data-l="핵심 혜택">지정 무료 특강, 교육(법인, 교육원) 할인</td></tr><tr class="c"><th scope="row">기업 준회원</th><td class="fee-c" data-l="연회비">100만 원</td><td class="vt-c" data-l="총회 의결권">있음</td><td data-l="핵심 혜택">바우처 사업 및 정부지원 사업 우선 안내</td></tr><tr class="c full"><th scope="row">기업 정회원</th><td class="fee-c" data-l="연회비">300만 원</td><td class="vt-c" data-l="총회 의결권">있음</td><td data-l="핵심 혜택">기업 AX 상담, 업무자동화, 정부지원사업 협업 및 지원</td></tr><tr class="p"><th scope="row">기업 프리미어 회원</th><td class="fee-c" data-l="연회비">1,000만 원</td><td class="vt-c" data-l="총회 의결권">있음</td><td data-l="핵심 혜택">맞춤형 AX 실행 워크숍, VIP 초청, 공동사업 우선 협의</td></tr></tbody></table></div>
-      <p class="mnote"><b>+</b><span><strong>총회 의결권</strong> 개인 정회원과 기업 준회원·기업 정회원·기업 프리미어 회원은 정관상 정회원으로서 총회 의결권을 행사합니다. 의결권 행사 절차는 정관에 따릅니다. 또한 상위회원은 하위 회원의 모든 혜택을 포함합니다.</span></p>
+      <div class="tbl"><table class="fv-t"><thead><tr><th scope="col">가입 등급</th><th scope="col">연회비</th><th scope="col">총회 의결권</th><th scope="col">핵심 혜택</th></tr></thead><tbody><tr class="g"><th scope="row">개인 준회원</th><td class="fee-c" data-l="연회비">10만 원</td><td class="vt-c no" data-l="총회 의결권">없음</td><td data-l="핵심 혜택">AI 뉴스레터, 포럼, AI 콘텐츠 상영회 초청, 현장 교류</td></tr><tr class="g full"><th scope="row">개인 정회원</th><td class="fee-c" data-l="연회비">30만 원</td><td class="vt-c" data-l="총회 의결권">있음</td><td data-l="핵심 혜택">지정 무료 특강, 교육(법인, 교육원) 할인</td></tr><tr class="c"><th scope="row">기업 준회원</th><td class="fee-c" data-l="연회비">100만 원</td><td class="vt-c" data-l="총회 의결권">있음</td><td data-l="핵심 혜택">바우처 사업 및 정부지원 사업 우선 안내</td></tr><tr class="c full"><th scope="row">기업 정회원</th><td class="fee-c" data-l="연회비">300만 원</td><td class="vt-c" data-l="총회 의결권">있음</td><td data-l="핵심 혜택">기업 AX 상담, 업무자동화, 정부지원사업 협업 및 지원</td></tr><tr class="p"><th scope="row">기업 프리미어 회원</th><td class="fee-c" data-l="연회비">1,000만 원</td><td class="vt-c" data-l="총회 의결권">있음</td><td data-l="핵심 혜택">맞춤형 AX 실행 워크숍, VIP 초청, 공동사업 우선 협의</td></tr></tbody></table></div>
+      <p class="mnote"><b>+</b><span><strong>*총회 의결권</strong> 개인 정회원과 기업 준회원·기업 정회원·기업 프리미어 회원은 정관상 정회원으로서 총회 의결권을 행사합니다. 의결권 행사 절차는 정관에 따릅니다. 또한 상위회원은 하위 회원의 모든 혜택을 포함합니다.</span></p>
     </div>
     <div class="mp rv">
       <h3 class="mb-h">개인 회원 혜택</h3>
