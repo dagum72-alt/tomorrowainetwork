@@ -444,11 +444,11 @@ html.sp-lock,html.sp-lock body{overflow:hidden}
 .join .eyebrow b{background:var(--biz);color:var(--ink)}
 .join h2{color:#fff}
 .join .lead{color:#CFE7E8}
-.join-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(20px,4vw,56px);margin-top:clamp(28px,4vw,48px);align-items:start}
-.info{border-radius:28px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);padding:clamp(22px,3vw,34px)}
+.join-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,56px);margin-top:clamp(28px,4vw,48px);align-items:stretch}
+.info{display:flex;flex-direction:column;border-radius:28px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);padding:clamp(22px,3vw,34px)}
 .info h3{font-size:clamp(17px,.6vw + 14.6px,21px);margin-bottom:8px}
-.info dl{display:grid}
-.info .r{display:grid;grid-template-columns:76px 1fr;gap:14px;padding:13px 0;border-top:1px solid rgba(255,255,255,.14);font-size:clamp(14px,.3vw + 13px,15.5px);line-height:1.55}
+.info dl{display:grid;flex:1}
+.info .r{display:grid;align-content:center;grid-template-columns:76px 1fr;gap:14px;padding:13px 0;border-top:1px solid rgba(255,255,255,.14);font-size:clamp(14px,.3vw + 13px,15.5px);line-height:1.55}
 .info .r:first-child{border-top:0}
 .info dt{color:var(--biz);font-weight:700}
 .info dd{color:#E8F3F4}
@@ -1545,6 +1545,7 @@ html.lp-on{overflow:hidden}
           <div class="r"><dt>주요 대상</dt><dd><span class="k">시민, 청년, 취약계층,</span> <span class="k">기업, 공공기관, AI 전문가</span></dd></div>
           <div class="r"><dt>주소</dt><dd><span class="k">부산시 수영구</span> <span class="k">수영로 465 6F</span></dd></div>
           <div class="r"><dt>대표전화</dt><dd><a href="tel:18008327">1800-8327</a></dd></div>
+          <div class="r"><dt>이메일</dt><dd><a href="mailto:t-ainet.org@gmail.com">t-ainet.org@gmail.com</a></dd></div>
           <div class="r"><dt>웹사이트</dt><dd><a href="https://www.tomorrowainetwork.com" rel="noopener">www.tomorrowainetwork.com</a></dd></div>
           <div class="r"><dt>협력 대상</dt><dd><span class="k">중앙정부, 지방자치단체,</span> <span class="k">공공기관, 대학, 연구기관, 기업</span></dd></div>
         </dl>
@@ -1823,7 +1824,7 @@ html.lp-on{overflow:hidden}
     </div>
     <div class="cp">
       <p><span class="k">(사)내일의AI네트워크</span> <span class="k">설립 준비 중</span></p>
-      <p class="ct"><span class="k">부산시 수영구 수영로 465 6F</span> <span class="k">대표전화 <a href="tel:18008327">1800-8327</a></span> <span class="k"><a href="https://www.tomorrowainetwork.com" rel="noopener">www.tomorrowainetwork.com</a></span></p>
+      <p class="ct"><span class="k">부산시 수영구 수영로 465 6F</span> <span class="k">대표전화 <a href="tel:18008327">1800-8327</a></span> <span class="k">이메일 <a href="mailto:t-ainet.org@gmail.com">t-ainet.org@gmail.com</a></span> <span class="k"><a href="https://www.tomorrowainetwork.com" rel="noopener">www.tomorrowainetwork.com</a></span></p>
       <p><span class="k">본 사이트의 내용은 설립계획서(안) 기준이며</span> <span class="k">설립 절차에 따라 변경될 수 있습니다.</span></p>
       <p><span class="k">© 2026</span> <span class="k">Tomorrow's AI Network Association</span></p>
     </div>
