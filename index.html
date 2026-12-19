@@ -444,6 +444,11 @@ html.sp-lock,html.sp-lock body{overflow:hidden}
 .join .eyebrow b{background:var(--biz);color:var(--ink)}
 .join h2{color:#fff}
 .join .lead{color:#CFE7E8}
+.japp{display:flex;align-items:center;justify-content:space-between;gap:20px 32px;margin-top:clamp(24px,3vw,36px);padding:clamp(20px,2.6vw,32px);border-radius:24px;background:#fff;color:var(--ink)}
+.japp h3{font-size:clamp(19px,.8vw + 15px,24px)}.japp p{margin-top:6px;font-size:15.5px;line-height:1.6;color:var(--ink-2);word-break:keep-all}
+.japp a{flex:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 26px;border-radius:99px;background:#12302F;color:#fff;font-size:16px;font-weight:700;text-decoration:none;transition:background .25s}
+.japp a:hover{background:var(--res-d)}.japp a:focus-visible{outline:3px solid var(--res);outline-offset:3px}.japp svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:760px){.japp{flex-direction:column;align-items:stretch}}
 .join-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,56px);margin-top:clamp(28px,4vw,48px);align-items:stretch}
 .info{display:flex;flex-direction:column;border-radius:28px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);padding:clamp(22px,3vw,34px)}
 .info h3{font-size:clamp(17px,.6vw + 14.6px,21px);margin-bottom:8px}
@@ -683,8 +688,8 @@ noscript style{display:none}
 .mo .mn{font-size:clamp(12px,1vw,14.5px);font-weight:700;color:var(--ink)}
 .mo i{width:14px;height:14px;border-radius:50%;background:var(--ec);box-shadow:0 0 0 4px color-mix(in srgb,var(--ec) 22%,transparent)}
 .mo .ml{font-family:var(--of);font-size:10.5px;font-weight:700;letter-spacing:.06em;color:var(--ec-d)}
-.mo.g,.mo.s{background:color-mix(in srgb,var(--ec) 14%,#fff);border-color:color-mix(in srgb,var(--ec) 45%,#fff)}
-.cal .f{--ec:var(--res);--ec-d:var(--res-d)}.cal .g{--ec:#5E8F18;--ec-d:#4A7412}.cal .s{--ec:#1F5E60;--ec-d:#0E4646}
+.cal .mo.g,.cal .mo.s{background:var(--ec);border-color:var(--ec)}.mo.g .mn,.mo.s .mn,.mo.g .ml,.mo.s .ml{color:#fff}.mo.g i,.mo.s i{background:#fff;box-shadow:0 0 0 4px rgba(255,255,255,.35)}
+.cal .f{--ec:var(--res);--ec-d:var(--res-d)}.cal .g{--ec:#CF4A0A;--ec-d:#B23C05}.cal .s{--ec:#1D4ED8;--ec-d:#1A43B8}
 .evs{margin-top:clamp(18px,2.6vw,28px);display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,1.8vw,20px)}
 .ev{display:grid;grid-template-columns:auto 1fr;gap:12px;background:#fff;border-radius:22px;border:1px solid var(--line);padding:clamp(18px,2.2vw,26px)}
 .ev-dot{width:14px;height:14px;border-radius:50%;margin-top:4px;background:var(--ec)}
@@ -1400,15 +1405,15 @@ html.lp-on{overflow:hidden}.lp:focus{outline:0}
       <button type="button" data-zoom="assets/tain-poster-2027.webp"><img src="assets/tain-poster-2027.webp" alt="사단법인 내일의에이아이네트워크 2027 주요 프로그램 포스터" loading="lazy" width="941" height="1672"></button>
       <div><div class="p27-tx"><p class="ev-en">2027 PROGRAM</p><h3>2027 주요 프로그램</h3><p class="p27-ds">AI로 함께 만드는 내일의 산업·문화·교육 생태계</p>
         <ul><li>투모로우 포럼</li><li>AI 이노베이션 갈라</li><li>AI 퓨처 서밋</li><li>투모로우 AI 시네마 셀렉션</li><li>투모로우 AI 어워즈</li></ul></div>
-        <p class="p27-go"><button class="pt-go" type="button" onclick="this.closest('.p27').querySelector('[data-zoom]').click()">포스터 크게 보기 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button><a class="pt-go" href="#join">회원가입 신청하기 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p></div>
+        <p class="p27-go"><button class="pt-go" type="button" onclick="this.closest('.p27').querySelector('[data-zoom]').click()">포스터 크게 보기 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button><a class="pt-go" href="https://docs.google.com/forms/d/e/1FAIpQLSfnb4rW1iHMBKqhzkMI2J6PNk3kAaIlAO6jFoAGTudY1iKJDw/viewform" target="_blank" rel="noopener">회원가입 신청하기 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p></div>
     </div>
 
     <div class="cal rv" aria-label="연간 행사 일정">
       <ol class="months"><li class="mo f" data-page="p-forum" role="button" tabindex="0"><span class="mn">1월</span><i aria-hidden="true"></i><span class="ml">FORUM</span></li><li class="mo f" data-page="p-forum" role="button" tabindex="0"><span class="mn">2월</span><i aria-hidden="true"></i><span class="ml">FORUM</span></li><li class="mo f" data-page="p-forum" role="button" tabindex="0"><span class="mn">3월</span><i aria-hidden="true"></i><span class="ml">FORUM</span></li><li class="mo f" data-page="p-forum" role="button" tabindex="0"><span class="mn">4월</span><i aria-hidden="true"></i><span class="ml">FORUM</span></li><li class="mo f" data-page="p-forum" role="button" tabindex="0"><span class="mn">5월</span><i aria-hidden="true"></i><span class="ml">FORUM</span></li><li class="mo g" data-page="p-gala" role="button" tabindex="0"><span class="mn">6월</span><i aria-hidden="true"></i><span class="ml">GALA</span></li><li class="mo f" data-page="p-forum" role="button" tabindex="0"><span class="mn">7월</span><i aria-hidden="true"></i><span class="ml">FORUM</span></li><li class="mo f" data-page="p-forum" role="button" tabindex="0"><span class="mn">8월</span><i aria-hidden="true"></i><span class="ml">FORUM</span></li><li class="mo f" data-page="p-forum" role="button" tabindex="0"><span class="mn">9월</span><i aria-hidden="true"></i><span class="ml">FORUM</span></li><li class="mo f" data-page="p-forum" role="button" tabindex="0"><span class="mn">10월</span><i aria-hidden="true"></i><span class="ml">FORUM</span></li><li class="mo f" data-page="p-forum" role="button" tabindex="0"><span class="mn">11월</span><i aria-hidden="true"></i><span class="ml">FORUM</span></li><li class="mo s" data-page="p-summit" role="button" tabindex="0"><span class="mn">12월</span><i aria-hidden="true"></i><span class="ml">SUMMIT</span></li></ol>
       <ul class="evs">
-        <li class="ev f"><button class="ev-ph" type="button" data-page="p-forum" aria-label="투모로우 포럼 2027 포스터와 일정 보기"><img class="bg" src="assets/forum-20270129.webp" alt="" loading="lazy"><img class="po" src="assets/forum-20270129.webp" alt="" loading="lazy"><span>2027년 1월 29일(금)</span></button><span class="ev-dot" aria-hidden="true"></span><div><p class="ev-en">TOMORROW FORUM</p><h3>투모로우 포럼</h3><p class="ev-when">매년 1~5월, 7~11월 / 연 10회</p><p class="ev-ds">(사)내일의에이아이네트워크의 정기 월례 AI 지식교류 및 미래전략 포럼</p><button class="pt-go" type="button" data-page="p-forum">자세히 보기 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div></li>
+        <li class="ev f"><button class="ev-ph" type="button" data-page="p-forum" aria-label="투모로우 포럼 2027 포스터와 일정 보기"><img class="bg" src="assets/forum-20270129.webp" alt="" loading="lazy"><img class="po" src="assets/forum-20270129.webp" alt="" loading="lazy"><span>1월 29일 · 2월 25일</span></button><span class="ev-dot" aria-hidden="true"></span><div><p class="ev-en">TOMORROW FORUM</p><h3>투모로우 포럼</h3><p class="ev-when">매년 1~5월, 7~11월 / 연 10회</p><p class="ev-ds">(사)내일의에이아이네트워크의 정기 월례 AI 지식교류 및 미래전략 포럼</p><button class="pt-go" type="button" data-page="p-forum">자세히 보기 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div></li>
         <li class="ev g"><button class="ev-ph" type="button" data-page="p-gala" aria-label="AI 이노베이션 갈라 영상과 사진 보기"><img class="bg" src="assets/gala/poster-1.webp" alt="" loading="lazy"><img class="po" src="assets/gala/poster-1.webp" alt="" loading="lazy"><span>▶ 영상 · 사진 213장</span></button><span class="ev-dot" aria-hidden="true"></span><div><p class="ev-en">AI INNOVATION GALA</p><h3>AI 이노베이션 갈라</h3><p class="ev-when">매년 6월 / 연 1회</p><p class="ev-ds">(사)내일의에이아이네트워크 상반기 결산 및 AI 융복합 엔터테인먼트 행사</p><button class="pt-go" type="button" data-page="p-gala">자세히 보기 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div></li>
-        <li class="ev s"><button class="ev-ph" type="button" data-page="p-summit" aria-label="AI 퓨처 서밋 포스터 보기"><img class="bg" src="assets/summit-2026-main-v3.webp" alt="" loading="lazy"><img class="po" src="assets/summit-2026-main-v3.webp" alt="" loading="lazy"><span>포스터 3장</span></button><span class="ev-dot" aria-hidden="true"></span><div><p class="ev-en">AI FUTURE SUMMIT</p><h3>AI 퓨처 서밋</h3><p class="ev-when">매년 12월 / 연 1회</p><p class="ev-ds">(사)내일의에이아이네트워크 연말 사업결산 및 AI 미래전략·정책·산업 전문 포럼</p><button class="pt-go" type="button" data-page="p-summit">자세히 보기 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div></li>
+        <li class="ev s"><button class="ev-ph" type="button" data-page="p-summit" aria-label="AI 퓨처 서밋 사진과 포스터 보기"><img class="bg" src="assets/summit-2026-main-v3.webp" alt="" loading="lazy"><img class="po" src="assets/summit-2026-main-v3.webp" alt="" loading="lazy"><span>사진 10장 · 포스터 3장</span></button><span class="ev-dot" aria-hidden="true"></span><div><p class="ev-en">AI FUTURE SUMMIT</p><h3>AI 퓨처 서밋</h3><p class="ev-when">매년 12월 / 연 1회</p><p class="ev-ds">(사)내일의에이아이네트워크 연말 사업결산 및 AI 미래전략·정책·산업 전문 포럼</p><button class="pt-go" type="button" data-page="p-summit">자세히 보기 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div></li>
       </ul>
     </div>
 
@@ -1563,7 +1568,7 @@ html.lp-on{overflow:hidden}.lp:focus{outline:0}
       <div class="tbl"><table class="bv-t"><thead><tr><th scope="col">회원 등급</th><th scope="col">제공 혜택</th><th scope="col">이용 내용</th></tr></thead><tbody><tr class="c"><th scope="rowgroup" rowspan="3">기업 준회원</th><td class="bv-n">지원사업 우선 안내 및 협업</td><td>민간 및 정부 지원사업을 우선 안내하고 협업합니다. 기업 내 지정 담당자에게 AI 정책, 기업 활용 사례, 교육 일정도 함께 제공합니다.</td></tr><tr class="c"><td class="bv-n">비즈니스 기술 교류 우선 제공</td><td>AI 기술기업, 교육·연구기관, 콘텐츠 제작사와 교류할 기회를 우선 제공합니다. 도입 경험을 듣고 협력 가능성을 논의할 수 있습니다.</td></tr><tr class="c"><td class="bv-n">공식 행사 2인 초청</td><td>지정 행사에 기업당 2인까지 초청합니다. 경영진과 실무자가 함께 참석해 AI 도입 전략과 현장 사례를 공유해 드립니다.</td></tr></tbody><tbody><tr class="c full"><th scope="rowgroup" rowspan="3">기업 정회원</th><td class="bv-n">AX 전문가 기초상담</td><td>반복 업무, 문서 관리, 고객 응대 등 AI 전환(AX)을 시도할 업무를 AX 전문가와 함께 찾습니다. 상담 후 실행 단계를 요약해 드립니다.</td></tr><tr class="c full"><td class="bv-n">임직원 단체 AX 무료 교육 1회</td><td>임직원 단체 AX 교육을 1회 무료로 제공합니다. 경영진과 실무 관리자의 역할에 맞는 AI 교육을 안내하고, 지정 과정에 우선 신청 또는 기업 회원가 혜택을 제공합니다.</td></tr><tr class="c full"><td class="bv-n">정부 지원사업 협업</td><td>기업의 업종과 도입 과제에 맞는 정부 지원사업 공동진행 및 협업을 통하여 정회원 기업을 지원합니다.</td></tr></tbody><tbody><tr class="p"><th scope="rowgroup" rowspan="6">기업 프리미어 회원</th><td class="bv-n">AX 실행계획과 점검</td><td>연 1회 맞춤형 과제 발굴 미팅으로 우선순위, 담당 부서, 시범 적용 범위와 성과 지표를 정리합니다.</td></tr><tr class="p"><td class="bv-n">맞춤 워크숍 및 맞춤교육</td><td>품질보고서 작성, 사내 문서 검색, 고객 문의 분류, 홍보 콘텐츠 제작 등 기업이 선택한 업무를 중심으로 임직원 워크숍 및 맞춤교육을 지원, 구성합니다.</td></tr><tr class="p"><td class="bv-n">공동 프로젝트 우선 협의</td><td>연구기관, AI 기술기업, 콘텐츠 제작사와 공동연구, 시범 적용, 교육과정 또는 콘텐츠 공동 제작의 추진 가능성을 우선 검토합니다.</td></tr><tr class="p"><td class="bv-n">VIP 초청과 기업 소개</td><td>지정 행사에 대표 또는 임원을 VIP로 초청하고 법인 홈페이지에 기업 로고·소개문·링크를 게재합니다. 우수 사례는 행사 발표나 T-AINET TV 인터뷰를 협의할 수 있습니다.</td></tr><tr class="p"><td class="bv-n">협력기관 미팅 주선</td><td>기업의 실행과제에 맞는 정부·지자체 사업을 살피고, 공동 추진 조건이 맞는 경우 연구기관·지원기관·협력기업과의 미팅을 주선합니다.</td></tr><tr class="p"><td class="bv-n">「김부장의 AI 급소」 40시간 교육 무료 <em class="nw">신규 가입</em></td><td>새로 가입하시면 기업 업무자동화와 전사적 AI 에이전트 교육 40시간 과정을 무료로 제공합니다.</td></tr></tbody></table></div>
       <p class="mnote"><b>+</b><span><strong>혜택 이용 안내</strong> 행사 초청과 교육 우대는 프로그램별 좌석, 참가비와 신청 조건에 따릅니다. 시범사업 구축·공동연구·콘텐츠 제작의 추진 범위와 비용은 별도로 협의합니다(신규 회원 특별 혜택은 제외).</span></p>
     </div>
-    <div class="mcta rv"><a class="pt-go" href="#join">회원 가입 신청 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    <div class="mcta rv"><a class="pt-go" href="https://docs.google.com/forms/d/e/1FAIpQLSfnb4rW1iHMBKqhzkMI2J6PNk3kAaIlAO6jFoAGTudY1iKJDw/viewform" target="_blank" rel="noopener">회원 가입 신청 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
   </div>
 </section>
 
@@ -1572,7 +1577,8 @@ html.lp-on{overflow:hidden}.lp:focus{outline:0}
   <div class="wrap">
     <p class="eyebrow rv"><b>13</b>JOIN · 가입·문의</p>
     <h2 class="rv"><span class="k">가입·분과 참여·협력 제안</span> <span class="k">문의</span></h2>
-    <p class="lead rv"><span class="k">아래 양식을 남겨 주시면</span> <span class="k">확인 후 연락드립니다.</span></p>
+    <p class="lead rv"><span class="k">회원가입은 신청서로,</span> <span class="k">그 밖의 문의는 아래 양식으로 남겨 주시면</span> <span class="k">확인 후 연락드립니다.</span></p>
+    <div class="japp rv"><div><h3>회원가입 신청</h3><p>신청서 제출 → 사무국 확인 후 연회비 납부 안내 → 납부 확인 후 회원 등록</p></div><a href="https://docs.google.com/forms/d/e/1FAIpQLSfnb4rW1iHMBKqhzkMI2J6PNk3kAaIlAO6jFoAGTudY1iKJDw/viewform" target="_blank" rel="noopener">회원가입 신청서 작성하기 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
     <div class="join-grid">
       <aside class="info rv">
         <h3>협회 정보</h3>
@@ -1594,8 +1600,8 @@ html.lp-on{overflow:hidden}.lp:focus{outline:0}
       <form class="form rv" id="joinForm" name="join" method="POST" action="https://script.google.com/macros/s/AKfycbxHWXxzR_AsX9u7PdsMj3nSENWdBtVS05EJL1zrkE7JN7FVPSc_yPNZ2A0bmQ4rOYs/exec" style="--d:.12s" novalidate>
         <input type="hidden" name="form-name" value="join">
         <p class="hp"><label>비워 두세요 <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
-        <h3>가입 신청·문의</h3>
-        <p class="hint">별표(*) 항목은 필수입니다. 연회비는 사무국에서 입금 계좌를 안내받은 뒤 납부해 주세요.</p>
+        <h3>문의·협력 제안</h3>
+        <p class="hint">별표(*) 항목은 필수입니다. 회원가입은 위의 회원가입 신청서로 받습니다.</p>
         <div class="two">
           <div class="fld"><label for="f-name">이름 <em>*</em></label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
           <div class="fld"><label for="f-org">소속·직함</label><input id="f-org" name="organization" type="text" autocomplete="organization"></div>
@@ -1604,17 +1610,10 @@ html.lp-on{overflow:hidden}.lp:focus{outline:0}
           <div class="fld"><label for="f-mail">이메일 <em>*</em></label><input id="f-mail" name="email" type="email" autocomplete="email" required></div>
           <div class="fld"><label for="f-tel">연락처</label><input id="f-tel" name="phone" type="tel" autocomplete="tel"></div>
         </div>
-        <div class="fld"><label for="f-type">가입 등급·문의 분야 <em>*</em></label>
+        <div class="fld"><label for="f-type">문의 분야 <em>*</em></label>
           <select id="f-type" name="interest" required>
             <option value="" selected disabled>선택해 주세요</option>
-            <optgroup label="회원 가입 신청">
-            <option>회원 가입 · 개인 준회원 10만 원</option>
-            <option>회원 가입 · 개인 정회원 30만 원</option>
-            <option>회원 가입 · 기업 준회원 100만 원</option>
-            <option>회원 가입 · 기업 정회원 300만 원</option>
-            <option>회원 가입 · 기업 프리미어 1,000만 원</option>
-            </optgroup>
-            <optgroup label="문의">
+            
             <option>운영위원회</option>
             <option>AI콘텐츠융합위원회</option>
             <option>포럼네트워크위원회</option>
@@ -1624,12 +1623,12 @@ html.lp-on{overflow:hidden}.lp:focus{outline:0}
             <option>TOMORROW FORUM · AI FUTURE SUMMIT · AI INNOVATION GALA</option>
             <option>AI 문명축제</option>
             <option>협력 제안·기타 문의</option>
-            </optgroup>
+            
           </select>
         </div>
-        <div class="fld"><label for="f-msg">참여 희망·문의 내용</label><textarea id="f-msg" name="message" placeholder="가입 신청이면 관심 분야(AI 교육, 기업 AX·업무자동화, 포럼·네트워킹, AI 콘텐츠, 공동사업·연구)와 참여·협력 희망 내용을 적어 주세요."></textarea></div>
+        <div class="fld"><label for="f-msg">참여 희망·문의 내용</label><textarea id="f-msg" name="message" placeholder="관심 분야(AI 교육, 기업 AX·업무자동화, 포럼·네트워킹, AI 콘텐츠, 공동사업·연구)와 참여·협력 희망 내용을 적어 주세요."></textarea></div>
         <label class="agree"><input type="checkbox" name="consent" required><span><span class="ag1">개인정보 수집·이용에 동의합니다.</span><span class="ag2"><span class="k">수집 항목: 이름, 소속·직함,</span> <span class="k">이메일, 연락처, 문의 내용</span></span><span class="ag2"><span class="k">이용 목적: 가입 처리·회원 관리,</span> <span class="k">문의 응대</span></span><span class="ag2"><span class="k">보유 기간: 회원 자격 종료까지</span> <span class="k">(미가입 시 처리 완료까지)</span></span></span></label>
-        <button class="btn" type="submit">신청·문의 보내기</button>
+        <button class="btn" type="submit">문의 보내기</button>
         <p class="msg" id="formMsg" role="status" aria-live="polite"></p>
       </form>
     </div>
@@ -1646,7 +1645,7 @@ html.lp-on{overflow:hidden}.lp:focus{outline:0}
       <div class="blk"><h4>제공 혜택</h4><ul class="mpben"><li><strong>AI 소식과 자료</strong><span>AI 도구, 기업 활용 사례, 교육·공모 소식을 정기 뉴스레터로 받아봅니다. 관련 영상과 인터뷰는 T-AINET TV를 통해 소개합니다.</span></li><li><strong>포럼·AI 영화 상영회 무료 초청</strong><span>투모로우 포럼, 투모로우 AI 시네마 셀렉션 등 지정 프로그램에 무료로 초청합니다. 안내를 받고 관심 있는 행사에 신청할 수 있습니다.</span></li><li><strong>기업 네트워킹 기회</strong><span>AI 실무자, 창작자, 기업 관계자와 교류하고 상영회에서는 감독과의 대화(GV)를 통해 제작 과정과 사례를 접할 수 있습니다.</span></li></ul></div>
       
       <p class="mpnote"><b>+</b><span><strong>이용 안내</strong> 행사 초청과 교육 우대는 프로그램별 좌석, 참가비와 신청 조건에 따릅니다. 시범사업 구축·공동연구·콘텐츠 제작의 추진 범위와 비용은 별도로 협의합니다(신규 회원 특별 혜택은 제외).</span></p>
-      <div class="sp-end"><a class="sp-back" href="#join" data-close data-grade="회원 가입 · 개인 준회원 10만 원">이 등급으로 가입 신청</a></div>
+      <div class="sp-end"><a class="sp-back" href="https://docs.google.com/forms/d/e/1FAIpQLSfnb4rW1iHMBKqhzkMI2J6PNk3kAaIlAO6jFoAGTudY1iKJDw/viewform?usp=pp_url&amp;entry.1166224884=%EA%B0%9C%EC%9D%B8%20%EC%A4%80%ED%9A%8C%EC%9B%90%20%28%EC%97%B0%ED%9A%8C%EB%B9%84%2010%EB%A7%8C%20%EC%9B%90%29" target="_blank" rel="noopener">이 등급으로 가입 신청</a></div>
     </div>
   </div>
 </div>
@@ -1658,7 +1657,7 @@ html.lp-on{overflow:hidden}.lp:focus{outline:0}
       <div class="blk"><h4>제공 혜택</h4><ul class="mpben"><li><strong>무료 특강 연 2회 초청</strong><span>생성형 AI 활용, 업무자동화, AI 콘텐츠 기획 등 개설된 지정 특강 중 관심 있는 강의를 선택할 수 있습니다.</span></li><li><strong>주요 행사 우선 초청</strong><span>AI 이노베이션 갈라, AI 퓨처 서밋 등 주요 행사에 우선 초청하며, 지인 1인과 함께 참석할 수 있습니다.</span></li><li><strong>교육 회원가 할인</strong><span>지정 유료 교육·워크숍을 회원가로 이용할 수 있습니다.</span></li><li><strong>AI 기술 시연 프로젝트 참여</strong><span>AI 기술 시연 프로젝트에 참여하고, 위원회 활동, 포럼·상영회 운영, T-AINET TV 콘텐츠 기획 등 공개 모집하는 활동에 지원할 수 있습니다.</span></li><li><strong>기업 홍보영상 제작 <em class="nw">신규 가입</em></strong><span>새로 가입하시면 1분 30초(90초) 안팎의 기업 홍보영상을 제작해 드립니다.</span></li></ul></div>
       <p class="mpnote"><b>+</b><span><strong>하위 등급 혜택 포함</strong> 개인 준회원의 혜택을 모두 포함합니다.</span></p>
       <p class="mpnote"><b>+</b><span><strong>이용 안내</strong> 행사 초청과 교육 우대는 프로그램별 좌석, 참가비와 신청 조건에 따릅니다. 시범사업 구축·공동연구·콘텐츠 제작의 추진 범위와 비용은 별도로 협의합니다(신규 회원 특별 혜택은 제외).</span></p>
-      <div class="sp-end"><a class="sp-back" href="#join" data-close data-grade="회원 가입 · 개인 정회원 30만 원">이 등급으로 가입 신청</a></div>
+      <div class="sp-end"><a class="sp-back" href="https://docs.google.com/forms/d/e/1FAIpQLSfnb4rW1iHMBKqhzkMI2J6PNk3kAaIlAO6jFoAGTudY1iKJDw/viewform?usp=pp_url&amp;entry.1166224884=%EA%B0%9C%EC%9D%B8%20%EC%A0%95%ED%9A%8C%EC%9B%90%20%28%EC%97%B0%ED%9A%8C%EB%B9%84%2030%EB%A7%8C%20%EC%9B%90%29%20%E2%98%85" target="_blank" rel="noopener">이 등급으로 가입 신청</a></div>
     </div>
   </div>
 </div>
@@ -1671,7 +1670,7 @@ html.lp-on{overflow:hidden}.lp:focus{outline:0}
       <p class="mpnote nwb"><b>★</b><span><strong>신규 회원 특별 혜택</strong> 새로 가입하시면 1분 30초 안팎의 기업 홍보영상을 제작해 드립니다.</span></p>
       
       <p class="mpnote"><b>+</b><span><strong>이용 안내</strong> 행사 초청과 교육 우대는 프로그램별 좌석, 참가비와 신청 조건에 따릅니다. 시범사업 구축·공동연구·콘텐츠 제작의 추진 범위와 비용은 별도로 협의합니다(신규 회원 특별 혜택은 제외).</span></p>
-      <div class="sp-end"><a class="sp-back" href="#join" data-close data-grade="회원 가입 · 기업 준회원 100만 원">이 등급으로 가입 신청</a></div>
+      <div class="sp-end"><a class="sp-back" href="https://docs.google.com/forms/d/e/1FAIpQLSfnb4rW1iHMBKqhzkMI2J6PNk3kAaIlAO6jFoAGTudY1iKJDw/viewform?usp=pp_url&amp;entry.1166224884=%EA%B8%B0%EC%97%85%20%EC%A4%80%ED%9A%8C%EC%9B%90%20%28%EC%97%B0%ED%9A%8C%EB%B9%84%20100%EB%A7%8C%20%EC%9B%90%29%20%E2%98%85" target="_blank" rel="noopener">이 등급으로 가입 신청</a></div>
     </div>
   </div>
 </div>
@@ -1684,7 +1683,7 @@ html.lp-on{overflow:hidden}.lp:focus{outline:0}
       <p class="mpnote nwb"><b>★</b><span><strong>신규 회원 특별 혜택</strong> 새로 가입하시면 1분 30초 안팎의 기업 홍보영상을 제작해 드립니다.</span></p>
       <p class="mpnote"><b>+</b><span><strong>하위 등급 혜택 포함</strong> 기업 준회원 등 하위 회원의 혜택을 모두 포함합니다.</span></p>
       <p class="mpnote"><b>+</b><span><strong>이용 안내</strong> 행사 초청과 교육 우대는 프로그램별 좌석, 참가비와 신청 조건에 따릅니다. 시범사업 구축·공동연구·콘텐츠 제작의 추진 범위와 비용은 별도로 협의합니다(신규 회원 특별 혜택은 제외).</span></p>
-      <div class="sp-end"><a class="sp-back" href="#join" data-close data-grade="회원 가입 · 기업 정회원 300만 원">이 등급으로 가입 신청</a></div>
+      <div class="sp-end"><a class="sp-back" href="https://docs.google.com/forms/d/e/1FAIpQLSfnb4rW1iHMBKqhzkMI2J6PNk3kAaIlAO6jFoAGTudY1iKJDw/viewform?usp=pp_url&amp;entry.1166224884=%EA%B8%B0%EC%97%85%20%EC%A0%95%ED%9A%8C%EC%9B%90%20%28%EC%97%B0%ED%9A%8C%EB%B9%84%20300%EB%A7%8C%20%EC%9B%90%29%20%E2%98%85" target="_blank" rel="noopener">이 등급으로 가입 신청</a></div>
     </div>
   </div>
 </div>
@@ -1697,7 +1696,7 @@ html.lp-on{overflow:hidden}.lp:focus{outline:0}
       <p class="mpnote nwb"><b>★</b><span><strong>신규 회원 특별 혜택</strong> 새로 가입하시면 1분 30초 안팎의 기업 홍보영상을 제작해 드립니다.</span></p>
       <p class="mpnote"><b>+</b><span><strong>하위 등급 혜택 포함</strong> 기업 정회원 등 하위 회원의 혜택을 모두 포함합니다.</span></p>
       <p class="mpnote"><b>+</b><span><strong>이용 안내</strong> 행사 초청과 교육 우대는 프로그램별 좌석, 참가비와 신청 조건에 따릅니다. 시범사업 구축·공동연구·콘텐츠 제작의 추진 범위와 비용은 별도로 협의합니다(신규 회원 특별 혜택은 제외).</span></p>
-      <div class="sp-end"><a class="sp-back" href="#join" data-close data-grade="회원 가입 · 기업 프리미어 1,000만 원">이 등급으로 가입 신청</a></div>
+      <div class="sp-end"><a class="sp-back" href="https://docs.google.com/forms/d/e/1FAIpQLSfnb4rW1iHMBKqhzkMI2J6PNk3kAaIlAO6jFoAGTudY1iKJDw/viewform?usp=pp_url&amp;entry.1166224884=%EA%B8%B0%EC%97%85%20%ED%94%84%EB%A6%AC%EB%AF%B8%EC%96%B4%20%ED%9A%8C%EC%9B%90%20%28%EC%97%B0%ED%9A%8C%EB%B9%84%201%2C000%EB%A7%8C%20%EC%9B%90%29%20%E2%98%85" target="_blank" rel="noopener">이 등급으로 가입 신청</a></div>
     </div>
   </div>
 </div>
@@ -1718,8 +1717,10 @@ html.lp-on{overflow:hidden}.lp:focus{outline:0}
     <div class="sp-bar"><p class="sp-crumb">PARTS <span>›</span> 02</p><button class="sp-x" type="button" aria-label="닫기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
     <div class="sp-body">
       <header class="vh has-img"><div><p class="vt">(사)내일의에이아이네트워크 포럼 및 주요행사</p><h2 id="p-forum-t">투모로우 포럼 <small>TOMORROW FORUM</small></h2></div><figure class="vh-img"><img alt="투모로우 포럼 현장" data-from=".pt2 .pt-photo"></figure></header>
-      <div class="blk"><h4>투모로우 포럼 2027</h4><div class="pi" data-set><button type="button" data-zoom="assets/forum-20270129.webp"><img src="assets/forum-20270129.webp" alt="투모로우 포럼 2027 포스터" loading="lazy" width="941" height="1672"></button>
+      <div class="blk"><h4>1월 투모로우 포럼</h4><div class="pi" data-set><button type="button" data-zoom="assets/forum-20270129.webp"><img src="assets/forum-20270129.webp" alt="투모로우 포럼 2027 포스터" loading="lazy" width="941" height="1672"></button>
         <div><p class="pi-t">AI 시대, 작은 기업은 어떻게 더 큰 미래를 만드는가?</p><dl class="sd-info"><div><dt>일시</dt><dd>2027년 1월 29일(금) 18:00~21:00 <small>(18:00~19:00 네트워킹, 19:00~21:00 발제 및 토론)</small></dd></div><div><dt>장소</dt><dd>국립부경대학교 소민홀</dd></div><div><dt>포럼 좌장</dt><dd>서용석 KAIST 미래전략대학원 교수</dd></div><div><dt>주최</dt><dd>(사)내일의에이아이네트워크 · KAIST 미래전략연구센터 · 정책공간 포용과 혁신 · 한국인공지능전문교육원</dd></div><div><dt>주관</dt><dd>T-AIN 포럼네트워크위원회 · (유)씨네버스C&amp;C</dd></div><div><dt>문의</dt><dd><a href="tel:1800-8327">1800-8327</a></dd></div></dl></div></div></div>
+      <div class="blk"><h4>2월 투모로우 포럼</h4><div class="pi" data-set><button type="button" data-zoom="assets/forum-20270225.webp"><img src="assets/forum-20270225.webp" alt="투모로우 포럼 2027년 2월 포스터 — AI 시대, 동반성장 2.0 어떻게 할 것인가?" loading="lazy" width="1080" height="1920"></button>
+        <div><p class="pi-t">AI 시대, 동반성장 2.0 어떻게 할 것인가?</p><dl class="sd-info"><div><dt>일시</dt><dd>2027년 2월 25일(목) 18:00~21:00 <small>(18:00~19:00 네트워킹, 19:00~21:00 발제 및 토론)</small></dd></div><div><dt>장소</dt><dd>동명대학교 대학본관 107호</dd></div><div><dt>포럼 좌장</dt><dd>초의수 신라대학교 명예교수</dd></div><div><dt>주최</dt><dd>(사)내일의에이아이네트워크 · KAIST 미래전략연구센터 · 정책공간 포용과 혁신 · 한국인공지능전문교육원</dd></div><div><dt>주관</dt><dd>T-AIN 포럼네트워크위원회 · (유)씨네버스C&amp;C</dd></div><div><dt>문의</dt><dd><a href="tel:1800-8327">1800-8327</a></dd></div></dl></div></div></div>
       <div class="blk"><h4>행사 개요</h4><dl class="ov"><div><dt>행사 성격</dt><dd>(사)내일의에이아이네트워크의 정기 월례 AI 지식교류 및 미래전략 포럼</dd></div><div><dt>개최 시기</dt><dd>매년 1~5월, 7~11월 / 연 10회</dd></div><div><dt>참여 대상</dt><dd>기업 CEO 및 임원, AI 전문가, 학계·연구기관, 공공기관 관계자, 사단법인 회원</dd></div><div><dt>행사 방향</dt><dd>AI 기술·산업·경제·사회·문화 등 다양한 분야의 미래 의제를 중심으로 전문가 강연, 토론 및 네트워킹을 진행하는 정기 교류 플랫폼</dd></div></dl></div>
       <div class="blk"><h4>주요 업무</h4><ol class="ax ax8"><li><b>01</b><strong>월례포럼 기획·운영</strong><span>연간 10회 정기포럼의 주제 선정, 프로그램 구성, 연사 섭외 및 행사 운영</span></li><li><b>02</b><strong>AI 미래전략 및 산업포럼</strong><span>AI 기술 발전, 미래산업, 기업 AX, 경영혁신 및 비즈니스 전략 관련 강연·토론</span></li><li><b>03</b><strong>AI 정책·사회변화 토론</strong><span>AI 시대의 경제·고용·교육·문화·사회구조 변화와 정책적 대응방안 논의</span></li><li><b>04</b><strong>AI 전문가 초청 및 지식교류</strong><span>국내외 AI 전문가, 석학, 연구인, 기업인, 저자 및 산업 리더 초청 강연</span></li><li><b>05</b><strong>AI 도서·지식 기반 포럼</strong><span>AI 및 미래전략 관련 주요 도서를 선정하여 저자 특강, 북토크 및 주제별 토론 진행</span></li><li><b>06</b><strong>기업·기관 네트워킹</strong><span>회원, 기업 CEO, 전문가, 공공기관 관계자 간 정기 교류 및 협력 기회 제공</span></li><li><b>07</b><strong>산학연관 협력사업 발굴</strong><span>포럼에서 논의된 의제를 기반으로 공동연구, 기업 협력 및 정책·산업 프로젝트 발굴</span></li><li><b>08</b><strong>포럼 성과 기록·확산</strong><span>강연·토론 내용의 영상 제작, 주요 의제 정리, 자료집 발간 및 T-AINET TV 연계 콘텐츠 확산</span></li></ol></div>
       <div class="sp-end"><button class="sp-back" type="button">닫기</button></div>
@@ -1733,6 +1734,7 @@ html.lp-on{overflow:hidden}.lp:focus{outline:0}
       <header class="vh"><p class="vt">(사)내일의에이아이네트워크 포럼 및 주요행사</p><h2 id="p-summit-t">AI 퓨처 서밋 <small>AI FUTURE SUMMIT</small></h2></header>
       <div class="blk"><h4>AI FUTURE SUMMIT 2026 포스터</h4><ul class="sd-posters" data-set><li><button type="button" data-zoom="assets/summit-2026-main-v3.webp"><img src="assets/summit-2026-main-v3.webp" alt="AI FUTURE SUMMIT 2026 메인 포스터 — AI 시대, 기술이 연결되고 사람이 만나고 비즈니스가 성장합니다 · 주요 행사 일정" loading="lazy" width="750" height="1030"></button></li><li><button type="button" data-zoom="assets/summit-2026-poster-2.webp"><img src="assets/summit-2026-poster-2.webp" alt="AI FUTURE SUMMIT 2026 포스터 — (주)세종기술 김부장의 AI 급소 사례발표, 에이전트 AI로 AI를 지휘하라!" loading="lazy" width="1055" height="1491"></button></li><li><button type="button" data-zoom="assets/summit-2026-poster-3-name.webp"><img src="assets/summit-2026-poster-3-name.webp" alt="AI FUTURE SUMMIT 2026 포스터 — 특별공연 AI융합송년공연, 전자 바이올린 세미·테너 김지현·소프라노 박지은" loading="lazy" width="1055" height="1491"></button></li></ul>
         <dl class="sd-info"><div><dt>일시</dt><dd>2026년 12월 17일(목) 18:00~21:00 <small>(네트워킹 16:30~18:00)</small></dd></div><div><dt>장소</dt><dd>그랜드모먼트 화이트홀 B2</dd></div><div><dt>공동주최</dt><dd>(사)내일의에이아이네트워크 · KAIST 미래전략연구센터 · 한국인공지능전문교육원</dd></div><div><dt>주관</dt><dd>(유)씨네버스C&amp;C</dd></div></dl></div>
+      <div class="blk gp-all" id="summit-photos" data-set><h4>현장 사진 10장</h4><ul class="gp"><li style="--r:1.859"><button type="button" data-zoom="assets/summit/01.webp"><img src="assets/summit/01-s.webp" alt="AI 퓨처 서밋 2026 — 축사" loading="lazy" width="720" height="387"></button></li><li style="--r:1.776"><button type="button" data-zoom="assets/summit/02.webp"><img src="assets/summit/02-s.webp" alt="AI 퓨처 서밋 2026 — 발제 1 · 노동 이후의 사회, 새로운 사회계약의 모색" loading="lazy" width="720" height="405"></button></li><li style="--r:1.000"><button type="button" data-zoom="assets/summit/03.webp"><img src="assets/summit/03-s.webp" alt="AI 퓨처 서밋 2026 — 발제 2 · AI 시대, 중소·중견기업의 생존과 도약" loading="lazy" width="720" height="720"></button></li><li style="--r:0.750"><button type="button" data-zoom="assets/summit/04.webp"><img src="assets/summit/04-s.webp" alt="AI 퓨처 서밋 2026 — 발제 2 · AI 시대, 중소·중견기업의 생존과 도약" loading="lazy" width="540" height="720"></button></li><li style="--r:0.750"><button type="button" data-zoom="assets/summit/05.webp"><img src="assets/summit/05-s.webp" alt="AI 퓨처 서밋 2026 — 발제 2 · AI 시대, 중소·중견기업의 생존과 도약" loading="lazy" width="540" height="720"></button></li><li style="--r:0.750"><button type="button" data-zoom="assets/summit/06.webp"><img src="assets/summit/06-s.webp" alt="AI 퓨처 서밋 2026 — 발제 2 · AI 시대, 중소·중견기업의 생존과 도약" loading="lazy" width="540" height="720"></button></li><li style="--r:1.333"><button type="button" data-zoom="assets/summit/07.webp"><img src="assets/summit/07-s.webp" alt="AI 퓨처 서밋 2026 — AI와 일자리 변화를 다룬 발제" loading="lazy" width="720" height="540"></button></li><li style="--r:1.333"><button type="button" data-zoom="assets/summit/08.webp"><img src="assets/summit/08-s.webp" alt="AI 퓨처 서밋 2026 — AI와 일자리 변화를 다룬 발제" loading="lazy" width="720" height="540"></button></li><li style="--r:1.045"><button type="button" data-zoom="assets/summit/09.webp"><img src="assets/summit/09-s.webp" alt="AI 퓨처 서밋 2026 — 기업 사례 발표 · AI 에이전트" loading="lazy" width="720" height="689"></button></li><li style="--r:1.777"><button type="button" data-zoom="assets/summit/10.webp"><img src="assets/summit/10-s.webp" alt="AI 퓨처 서밋 2026 — 투모로우 포럼 2027 소개" loading="lazy" width="720" height="405"></button></li></ul></div>
       <div class="blk"><h4>AI FUTURE SUMMIT 2026 행사 일정</h4><ol class="sd-prog sd-time"><li><b>16:30</b><span>네트워킹</span></li><li><b>18:00</b><span>석식</span></li><li><b>18:31</b><span>개막 영상</span></li><li><b>18:34</b><span>개막·축사·환영사<small>축사 정재민 KAIST 부총장 · 차재권 국립부경대 부총장 · 김수진 부산기술창업투자원 원장</small></span></li><li><b>18:54</b><span>발제 1 · AI 시대의 새로운 사회계약<small>서용석 KAIST 교수</small></span></li><li><b>19:12</b><span>발제 2 · AI 시대, 중소·중견기업의 생존과 도약<small>이대중 부산대 교수</small></span></li><li><b>19:18</b><span>발제 3 · 노동시장 이중구조와 대안<small>박가열 한국고용정보연구원</small></span></li><li><b>19:34</b><span>초청 발제 · 부산 제3개항 비전과 전략<small>초의수 신라대 명예교수</small></span></li><li><b>19:50</b><span>현장 질의응답<small>네 건의 발제</small></span></li><li><b>20:00</b><span>정책 프레젠테이션<small>지역 산업·경영 정책</small></span></li><li><b>20:10</b><span>기업 사례 발표<small>AI 에이전트의 업무자동화</small></span></li><li><b>20:28</b><span>축하 공연<small>전자바이올린·테너·소프라노</small></span></li><li><b>20:46</b><span>2027 비전 발표<small>투모로우 포럼 2027</small></span></li><li><b>20:54</b><span>폐막<small>21:00 행사 종료</small></span></li></ol></div>
       <div class="blk"><h4>행사 개요</h4><dl class="ov"><div><dt>행사 성격</dt><dd>(사)내일의에이아이네트워크 연말 사업결산 및 AI 미래전략·정책·산업 전문 포럼</dd></div><div><dt>개최 시기</dt><dd>매년 12월 / 연 1회</dd></div><div><dt>핵심 행사</dt><dd>KAIST 미래전략연구센터의 「KAIST 미래전략」 특별포럼</dd></div><div><dt>행사 방향</dt><dd>AI 시대의 국가·사회·경제·산업 변화에 대응하는 미래전략을 논의하고, 사단법인의 연간 성과와 차년도 비전을 공유하는 대표 연례행사</dd></div></dl></div>
       <div class="blk"><h4>주요 업무</h4><ol class="ax ax8"><li><b>01</b><strong>KAIST 미래전략 특별포럼</strong><span>KAIST 미래전략연구센터와 협력하여 국가 미래전략, AI 정책, 사회·경제 변화 및 미래산업 관련 특별포럼 개최</span></li><li><b>02</b><strong>AI 미래전략 및 정책토론</strong><span>AI 시대의 국가경쟁력, 산업혁신, 사회구조 변화, 지역균형발전 등 주요 의제 발표·토론</span></li><li><b>03</b><strong>연간 사업성과 결산</strong><span>사단법인의 연구·교육·포럼·콘텐츠·대외협력 등 연간 주요 사업성과 발표</span></li><li><b>04</b><strong>차년도 비전 및 사업계획 발표</strong><span>사단법인의 중장기 발전전략, 차년도 핵심사업 및 미래비전 공유</span></li><li><b>05</b><strong>AI 산업·기업 미래전략</strong><span>기업 AX 전환, 미래기술, 신산업 육성 및 AI 비즈니스 혁신전략 논의</span></li><li><b>06</b><strong>전문가·리더십 교류</strong><span>학계, 산업계, 정부·지자체, 기업 CEO 및 AI 전문가 간 정책·산업 네트워킹</span></li><li><b>07</b><strong>미래전략 연구성과 확산</strong><span>KAIST 미래전략 관련 연구성과와 AI 미래전략 연구원의 정책·산업 연구성과 공유</span></li><li><b>08</b><strong>연말 공식행사 및 시상</strong><span>사단법인 연례 공식행사, 우수회원·협력기관 공로 시상 및 연말 교류행사</span></li></ol></div>
@@ -2023,9 +2025,8 @@ window.addEventListener('resize',function(){if(window.innerWidth>=1000)closeMenu
 
 
 
-/* ── 칸 키보드 열기 · 팝업 내 이동 링크 ── */
+/* ── 칸 키보드 열기 ── */
 doc.addEventListener('keydown',function(e){var el=e.target;if((e.key==='Enter'||e.key===' ')&&el.matches&&el.matches('[role=button][data-page]')){e.preventDefault();el.click()}});
-doc.addEventListener('click',function(e){var a=e.target.closest('a[data-close]');if(!a)return;e.preventDefault();var g=a.getAttribute('data-grade');if(g)doc.getElementById('f-type').value=g;setTimeout(function(){var j=doc.getElementById(g?'joinForm':'join');if(j)j.scrollIntoView({behavior:'smooth'})},350)});
 
 
 /* ── 행사 팝업 사진: 카드 사진을 그대로 사용 ── */
@@ -2068,7 +2069,7 @@ if(form){
     var body=new URLSearchParams(new FormData(form)).toString();
     fetch('https://script.google.com/macros/s/AKfycbxHWXxzR_AsX9u7PdsMj3nSENWdBtVS05EJL1zrkE7JN7FVPSc_yPNZ2A0bmQ4rOYs/exec',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:body})
       .then(function(r){if(!r.ok)throw new Error('http '+r.status);return r.json()}).then(function(d){if(!d.ok)throw new Error('rejected');
-        msg.className='msg ok';msg.textContent='신청·문의가 접수되었습니다. 확인 후 연락드리겠습니다.';form.reset()})
+        msg.className='msg ok';msg.textContent='문의가 접수되었습니다. 확인 후 연락드리겠습니다.';form.reset()})
       .catch(function(){msg.className='msg er';msg.textContent='전송에 실패했습니다. 잠시 후 다시 시도해 주세요.'})
       .then(function(){btn.disabled=false});
   });
@@ -2091,7 +2092,7 @@ if(form){
     <section class="lp-card lp-side" data-key="lp-join-video" data-video="assets/tain-join" hidden>
       <div class="lp-media"><video playsinline preload="none" poster="assets/tain-join.webp" aria-label="회원 모집 영상"></video><button type="button" class="lp-play"><span class="lp-snd"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg>영상 보기</span></button><p class="lp-wait" role="status" hidden>소리를 준비하고 있습니다…</p></div>
       <div class="lp-cap"><b>회원을 모집합니다</b><span>57초</span></div>
-      <div class="lp-cta"><a class="lp-apply" href="#join">회원가입 신청하기</a><a href="#membership">회원 혜택 보기</a></div>
+      <div class="lp-cta"><a class="lp-apply" href="https://docs.google.com/forms/d/e/1FAIpQLSfnb4rW1iHMBKqhzkMI2J6PNk3kAaIlAO6jFoAGTudY1iKJDw/viewform" target="_blank" rel="noopener">회원가입 신청하기</a><a href="#membership">회원 혜택 보기</a></div>
       <div class="lp-ft"><button type="button" class="lp-today">오늘 하루 보지 않기</button><button type="button" class="lp-close">닫기 ✕</button></div>
     </section>
   </div>
