@@ -558,8 +558,8 @@ noscript style{display:none}
 .logo .lg{width:min(306px,calc(100vw - 104px));height:auto;max-width:none;transition:filter .35s}
 .hdr:not(.on):not(.open) .logo .lg,.ft .logo .lg{filter:brightness(0) invert(1)}
 .ft .logo .lg{width:min(286px,calc(100vw - 48px))}
-.ft .cp .ct a{text-decoration:underline;text-underline-offset:3px}
-.info dd a{text-decoration:underline;text-underline-offset:3px;color:inherit}
+.ft .cp .k{margin-right:18px}.ft .cp .ct a{text-decoration:none}.ft .cp .ct a:hover{color:#fff}
+.info dd a{text-decoration:none;color:inherit}.info dd a:hover{color:var(--biz)}
 /* ── 5대 사업파트 ── */
 .parts{background:#E2ECEB}
 .pgrid5{display:grid;grid-template-columns:repeat(6,1fr);gap:clamp(14px,2vw,24px);margin-top:clamp(32px,5vw,56px)}
@@ -688,8 +688,8 @@ noscript style{display:none}
 .mo .mn{font-size:clamp(12px,1vw,14.5px);font-weight:700;color:var(--ink)}
 .mo i{width:14px;height:14px;border-radius:50%;background:var(--ec);box-shadow:0 0 0 4px color-mix(in srgb,var(--ec) 22%,transparent)}
 .mo .ml{font-family:var(--of);font-size:10.5px;font-weight:700;letter-spacing:.06em;color:var(--ec-d)}
-.cal .mo.g,.cal .mo.s{background:var(--ec);border-color:var(--ec)}.mo.g .mn,.mo.s .mn,.mo.g .ml,.mo.s .ml{color:#fff}.mo.g i,.mo.s i{background:#fff;box-shadow:0 0 0 4px rgba(255,255,255,.35)}
-.cal .f{--ec:var(--res);--ec-d:var(--res-d)}.cal .g{--ec:#CF4A0A;--ec-d:#B23C05}.cal .s{--ec:#1D4ED8;--ec-d:#1A43B8}
+.cal .mo.g,.cal .mo.s{background:var(--es);border-color:var(--es)}.mo.g .mn,.mo.s .mn,.mo.g .ml,.mo.s .ml{color:var(--et)}.mo.g i,.mo.s i{box-shadow:0 0 0 4px rgba(255,255,255,.6)}
+.cal .f{--ec:var(--res);--ec-d:var(--res-d)}.cal .g{--ec:#7E6BBB;--ec-d:#5C4A97;--es:#C9BCEA;--et:#3B2C6B}.cal .s{--ec:#3F7DBD;--ec-d:#2B5F98;--es:#AFCFF0;--et:#173F6C}
 .evs{margin-top:clamp(18px,2.6vw,28px);display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,1.8vw,20px)}
 .ev{display:grid;grid-template-columns:auto 1fr;gap:12px;background:#fff;border-radius:22px;border:1px solid var(--line);padding:clamp(18px,2.2vw,26px)}
 .ev-dot{width:14px;height:14px;border-radius:50%;margin-top:4px;background:var(--ec)}
@@ -767,9 +767,9 @@ noscript style{display:none}
 .member{background:#E2ECEB}
 .mb-en{margin-top:-6px;font-family:var(--of);font-weight:600;font-size:13px;letter-spacing:.12em;color:#B07D22}
 .member h2{margin-top:6px}
-.member .g{--mc:var(--res);--mcd:var(--res-d);--mt:var(--tint-res)}
-.member .c{--mc:var(--pub);--mcd:var(--pub-d);--mt:var(--tint-pub)}
-.member .p{--mc:#C08A2B;--mcd:#8E6214;--mt:#FBF3E4}
+.member .g{--mc:#3E6FB3;--mcd:#2B5490;--mt:#EBF2FC;--ms:#C9DCF5}
+.member .c{--mc:#6E5BA6;--mcd:#53428A;--mt:#F2EEFB;--ms:#DACFF2}
+.member .p{--mc:#A4611B;--mcd:#83490F;--mt:#FDF3E6;--ms:#F6DCB8}
 .mb-bd{flex:none;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:16px;color:#fff;background-color:var(--mc)}
 .mtree{margin-top:clamp(28px,4vw,44px);display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto;column-gap:clamp(20px,4vw,56px);row-gap:16px;align-items:center;background:#fff;border:1px solid #D3E0DF;border-radius:28px;padding:clamp(20px,3vw,36px);position:relative}
 .mt-root{grid-row:1/3;align-self:center;padding:18px 26px;border-radius:18px;background:var(--ink);color:#fff;font-size:clamp(17px,1vw + 13px,21px);position:relative}
@@ -778,9 +778,9 @@ noscript style{display:none}
 .mt-h{padding:12px 10px;border-radius:14px;text-align:center;font-weight:700;color:#fff;background:var(--mc)}
 .mt-br ul{display:grid;gap:8px}
 .mt-leaf{display:flex;align-items:center;gap:12px;padding:10px 14px;border-radius:16px;background:var(--mt)}
-.mt-leaf .mb-bd{width:32px;height:32px;font-size:14px}
-.mt-leaf strong{display:block;font-size:15.5px;color:var(--ink)}
-.mt-leaf em{display:block;font-style:normal;font-size:13.5px;color:var(--ink-2)}
+.mt-leaf .mb-bd{width:36px;height:36px;font-size:15px}.mt-leaf[data-page$="2"],.mt-leaf.p{background:color-mix(in srgb,var(--ms) 62%,#fff)}
+.mt-leaf strong{display:block;font-size:17px;color:var(--ink)}
+.mt-leaf em{display:block;font-style:normal;font-size:15px;color:var(--ink-2)}
 .mlink{margin-top:16px;background:#fff;border:1px solid #D3E0DF;border-radius:24px;padding:clamp(18px,2.4vw,26px)}
 .mlink p{font-size:14px;font-weight:700;color:var(--res-d)}
 .mlink ul{margin-top:12px;display:flex;flex-wrap:wrap;gap:8px}
@@ -812,12 +812,8 @@ noscript style{display:none}
 .tbl tbody th{white-space:nowrap;color:var(--mcd,var(--ink));font-weight:700}
 .tbl .fee-c{white-space:nowrap;font-weight:700;color:var(--ink)}
 .mp .tbl table{font-size:clamp(15px,.25vw + 14px,17px)}.mp .tbl thead th{font-size:inherit}
-.mp .tbl th,.mp .tbl td{vertical-align:middle;word-break:keep-all}.mp .tbl th+td,.mp .tbl td+td,.mp .tbl thead th+th{border-left:1px solid var(--line)}
-.mp .tbl tbody th{background:var(--mt);text-align:center;white-space:normal;border-bottom-color:#fff}.mp .tbl tr.full th{background:color-mix(in srgb,var(--mc) 20%,#fff)}
+.mp .tbl th,.mp .tbl td{vertical-align:middle;word-break:keep-all}
 /* 내용 칸: 등급 색을 더 연하게 */
-.mp .tbl tbody td{background:color-mix(in srgb,var(--mt) 84%,#fff)}.mp .tbl tr.full td{background:color-mix(in srgb,var(--mc) 16%,#fff)}.mp .tbl tbody td:last-child{background:color-mix(in srgb,var(--mt) 62%,#fff)}.mp .tbl tr.full td:last-child{background:color-mix(in srgb,var(--mc) 11%,#fff)}
-.mp .bv-t thead th:first-child,.mp .fv-t .fee-c,.mp .fv-t .vt-c,.mp .fv-t thead th:nth-child(-n+3){text-align:center}
-.mp .bv-t tbody+tbody td,.mp .bv-t tbody+tbody th{border-top:1px solid var(--line)}.mp .bv-t tbody:not(:last-child) tr:last-child>*{border-bottom:0}
 .mcta{margin-top:clamp(28px,4vw,40px);display:flex;justify-content:center}
 .mcta .pt-go{text-decoration:none;padding:14px 26px;font-size:15px}
 @media(max-width:980px){.fees{grid-template-columns:1fr}}
@@ -852,20 +848,48 @@ noscript style{display:none}
 .mpf b{font-size:clamp(24px,2.2vw + 12px,36px);color:var(--mcd);letter-spacing:-.02em}
 .mpben{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
 .mpben li{position:relative;padding:14px 16px 14px 44px;border-radius:16px;background:#fff;border:1px solid var(--line);font-size:15px;line-height:1.5;color:var(--ink)}
-.mpben li::before{content:"";position:absolute;left:14px;top:15px;width:20px;height:20px;border-radius:50%;background:var(--res) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/12px no-repeat}
-#m-p .mpben li::before{background-color:#C08A2B}
+.mpben li::before{content:"";position:absolute;left:14px;top:15px;width:20px;height:20px;border-radius:50%;background:var(--mc,var(--res)) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/12px no-repeat}
 .mpben li strong{display:block}.mpben li span{display:block;margin-top:4px;font-size:14.5px;color:var(--ink-2);line-height:1.6}
-.mp .bv-t th:first-child,.mp .fv-t th:first-child{width:11em}.mp .bv-t .bv-n{font-weight:700;color:var(--mcd);width:15em}
-@media(max-width:700px){.mp .tbl table,.mp .tbl tbody,.mp .tbl tr,.mp .tbl tbody th,.mp .tbl td,.mp .bv-t .bv-n{display:block;width:auto;min-width:0}.mp .tbl thead{display:none}
-  .mp .tbl tbody th,.mp .bv-t th:first-child,.mp .fv-t th:first-child{width:auto;border:0;padding:12px 16px;font-size:16.5px;text-align:left}
-  .mp .tbl td,.mp .tbl td+td,.mp .tbl th+td,.mp .bv-t tbody+tbody td,.mp .bv-t tbody+tbody th{border:0;text-align:left}.mp .tbl td{padding:8px 16px 0}.mp .tbl td.bv-n{padding-top:16px}.mp .bv-t td:last-child{padding-bottom:16px}.mp .tbl td.bv-n,.mp .tbl td.vt-c{padding-bottom:10px}.mp .tbl td:last-child{padding-top:11px}.mp .tbl tr:last-child td:last-child,.mp .fv-t td:last-child{padding-bottom:18px}
-  .mp .fv-t td[data-l]{display:grid;grid-template-columns:6em 1fr;gap:8px;text-align:left}.mp .fv-t td[data-l]::before{content:attr(data-l);font-weight:400;color:var(--ink-2)}}
+/* 등급별 요약 표 */
+.tbl.fv{border:0;border-radius:0;background:none;overflow:visible}
+.mp .fv-t{border-collapse:separate;border-spacing:0 10px;min-width:0}
+.mp .fv-t th,.mp .fv-t td{border:0;padding:16px 18px;text-align:center}.mp .fv-t th:last-child,.mp .fv-t td:last-child{text-align:left}
+.mp .fv-t thead th{padding:13px 18px;white-space:nowrap}.mp .fv-t tr>:first-child{border-radius:18px 0 0 18px}.mp .fv-t tr>:last-child{border-radius:0 18px 18px 0}
+.mp .fv-t tbody th{width:10.5em;background:var(--ms);color:var(--mcd);font-size:1.06em;text-align:center}.mp .fv-t tr.full th{background:var(--mc);color:#fff}
+.mp .fv-t tbody td{background:var(--mt)}.mp .fv-t tbody .fee-c{color:var(--mcd);font-size:1.2em}.mp .fv-t .vt-c{white-space:nowrap;color:var(--ink-2)}
+.vt-y{display:inline-flex;align-items:center;gap:5px;font-weight:700;color:var(--mcd)}.vt-y svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.fv-c{display:flex;flex-wrap:wrap;gap:7px}.fv-c li{display:block;padding:6px 13px;border-radius:99px;background:color-mix(in srgb,var(--ms) 72%,#fff);color:var(--ink);font-size:15px;line-height:1.45}
+/* 등급별 혜택 카드 */
+.gcs{display:grid;gap:clamp(22px,2.6vw,34px);margin-top:clamp(18px,2vw,26px)}
+.gc{border-radius:26px;overflow:hidden;background:color-mix(in srgb,var(--mt) 45%,#fff);box-shadow:0 22px 44px -30px rgba(18,48,47,.45)}
+.gc-h{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:14px 18px;padding:clamp(16px,1.8vw,22px) clamp(18px,2.6vw,34px);background:var(--ms);color:var(--mcd)}
+.gc.full .gc-h{background:var(--mc);color:#fff}
+.gc-b{display:grid;place-items:center;width:50px;height:50px;border-radius:50%;background:#fff;color:var(--mcd);font-size:20px;font-weight:700}
+.gc h4{font-size:clamp(20px,1.7vw,25px);font-weight:700;line-height:1.3;color:inherit}
+.gc-h div p{display:flex;flex-wrap:wrap;gap:2px 16px;margin-top:3px;font-size:15px;line-height:1.5}
+.gc-f{display:grid;justify-items:end;line-height:1.2}.gc-f small{font-size:14px}.gc-f b{margin-top:3px;font-size:clamp(23px,2.1vw,31px);letter-spacing:-.02em}
+.gc-l{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(26px,2.8vw,38px) clamp(24px,3vw,44px);padding:clamp(24px,2.8vw,38px) clamp(18px,2.6vw,34px)}
+.gc-l li{display:block}.gc-l li:nth-child(5):last-child{grid-column:span 2}
+.gc-i{display:grid;place-items:center;width:48px;height:48px;border-radius:15px;background:var(--ms);color:var(--mcd)}
+.gc-i svg{width:25px;height:25px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.gc-l strong{display:block;margin-top:14px;font-size:clamp(17px,1.3vw,19px);line-height:1.45;color:var(--ink);word-break:keep-all}
+.gc-l p{margin-top:6px;font-size:clamp(15px,.2vw + 14px,16.5px);line-height:1.7;color:var(--ink-2);word-break:keep-all}
+@media(max-width:980px){.gc-l{grid-template-columns:1fr 1fr}.gc-l li:nth-child(odd):last-child{grid-column:1/-1}}
+@media(max-width:700px){
+  .mp .fv-t,.mp .fv-t tbody,.mp .fv-t tr,.mp .fv-t tbody th,.mp .fv-t td{display:block;width:auto}.mp .fv-t thead{display:none}
+  .mp .fv-t tr{border-radius:20px;overflow:hidden;background:var(--mt)}.mp .fv-t tr+tr{margin-top:14px}.mp .fv-t tr>:first-child,.mp .fv-t tr>:last-child{border-radius:0}
+  .mp .fv-t tbody th{padding:13px 18px;text-align:left;font-size:17.5px}
+  .mp .fv-t td[data-l]{display:grid;grid-template-columns:6em 1fr;gap:8px;align-items:baseline;padding:12px 18px 0;text-align:left;font-size:16px}.mp .fv-t td[data-l]::before{content:attr(data-l);font-size:15px;font-weight:400;color:var(--ink-2)}
+  .mp .fv-t td:last-child{grid-template-columns:1fr;padding-bottom:18px}
+  .gc-h{grid-template-columns:auto 1fr}.gc-b{width:44px;height:44px;font-size:18px}.gc-f{grid-column:1/-1;display:flex;align-items:baseline;gap:10px}.gc-f b{margin:0}
+  .gc-l{grid-template-columns:1fr;gap:24px}.gc-l li,.gc-l li:nth-child(5):last-child{grid-column:auto;display:grid;grid-template-columns:44px 1fr;gap:14px}.gc-i{width:44px;height:44px;border-radius:14px}.gc-l strong{margin-top:0}
+}
 .form{scroll-margin-top:90px;min-width:0}.join-grid>*,.info dd{min-width:0}.info dd{overflow-wrap:anywhere}@media(max-width:480px){.info .k{white-space:normal}}
 .mpnote{margin-top:16px;display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid #E7D3AE;border-radius:16px;padding:14px 16px;font-size:14.5px;color:var(--ink-2);line-height:1.6}
 .mpnote b{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:#C08A2B;color:#fff;font-size:14px}
 .mpnote strong{color:var(--ink);margin-right:6px}
 .sp.mpop .sp-back{text-decoration:none}
-.mpop .g{--mc:var(--res);--mcd:var(--res-d);--mt:var(--tint-res)}.mpop .c{--mc:var(--pub);--mcd:var(--pub-d);--mt:var(--tint-pub)}.mpop .p{--mc:#C08A2B;--mcd:#8E6214;--mt:#FBF3E4}
+#m-g1,#m-g2{--mc:#3E6FB3;--mcd:#2B5490;--mt:#EBF2FC;--ms:#C9DCF5}#m-c1,#m-c2{--mc:#6E5BA6;--mcd:#53428A;--mt:#F2EEFB;--ms:#DACFF2}#m-p{--mc:#A4611B;--mcd:#83490F;--mt:#FDF3E6;--ms:#F6DCB8}
 @media(max-width:600px){.mph{grid-template-columns:auto 1fr}.mpf{grid-column:1/-1;text-align:left;display:flex;align-items:baseline;gap:10px}}
 .gr-photo.has-photo .pt-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:30% 70%}
 .pt1 .pt-media.has-photo{height:auto;aspect-ratio:16/9;padding:0}
@@ -1550,7 +1574,7 @@ html.lp-on{overflow:hidden}.lp:focus{outline:0}
 
     <div class="mp rv">
       <h3 class="mb-h">회원 등급별 연회비와 의결권</h3>
-      <div class="tbl"><table class="fv-t"><thead><tr><th scope="col">가입 등급</th><th scope="col">연회비</th><th scope="col">총회 의결권</th><th scope="col">핵심 혜택</th></tr></thead><tbody><tr class="g"><th scope="row">개인 준회원</th><td class="fee-c" data-l="연회비">10만 원</td><td class="vt-c" data-l="총회 의결권">없음</td><td data-l="핵심 혜택">AI 뉴스레터, 포럼·AI 영화 상영회 무료 초청, 기업 네트워킹 기회</td></tr><tr class="g full"><th scope="row">개인 정회원</th><td class="fee-c" data-l="연회비">30만 원</td><td class="vt-c" data-l="총회 의결권">있음</td><td data-l="핵심 혜택">무료 특강 연 2회, 주요 행사 우선 초청(지인 1인 동반 가능), 교육 회원가 할인, AI 기술 시연 프로젝트 참여, 90초 기업 홍보영상 제작</td></tr><tr class="c"><th scope="row">기업 준회원</th><td class="fee-c" data-l="연회비">100만 원</td><td class="vt-c" data-l="총회 의결권">있음</td><td data-l="핵심 혜택">민간 및 정부 지원사업 우선 안내 및 협업, 비즈니스 기술 교류 우선 제공</td></tr><tr class="c full"><th scope="row">기업 정회원</th><td class="fee-c" data-l="연회비">300만 원</td><td class="vt-c" data-l="총회 의결권">있음</td><td data-l="핵심 혜택">기업 AX 전문가 기초상담, 임직원 단체 AX 무료 교육 1회, 정부 지원사업 협업</td></tr><tr class="p"><th scope="row">기업 프리미어 회원</th><td class="fee-c" data-l="연회비">1,000만 원</td><td class="vt-c" data-l="총회 의결권">있음</td><td data-l="핵심 혜택">AX 실행계획과 점검, 맞춤 워크숍·교육, VIP 초청과 기업 소개, 공동 프로젝트 우선 협의</td></tr></tbody></table></div>
+      <div class="tbl fv"><table class="fv-t"><thead><tr><th scope="col">가입 등급</th><th scope="col">연회비</th><th scope="col">총회 의결권</th><th scope="col">핵심 혜택</th></tr></thead><tbody><tr class="g"><th scope="row">개인 준회원</th><td class="fee-c" data-l="연회비">10만 원</td><td class="vt-c" data-l="총회 의결권">없음</td><td data-l="핵심 혜택"><ul class="fv-c"><li>AI 뉴스레터</li><li>포럼·AI 영화 상영회 무료 초청</li><li>기업 네트워킹 기회</li></ul></td></tr><tr class="g full"><th scope="row">개인 정회원</th><td class="fee-c" data-l="연회비">30만 원</td><td class="vt-c" data-l="총회 의결권"><span class="vt-y"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>있음</span></td><td data-l="핵심 혜택"><ul class="fv-c"><li>무료 특강 연 2회</li><li>주요 행사 우선 초청(지인 1인 동반 가능)</li><li>교육 회원가 할인</li><li>AI 기술 시연 프로젝트 참여</li><li>90초 기업 홍보영상 제작</li></ul></td></tr><tr class="c"><th scope="row">기업 준회원</th><td class="fee-c" data-l="연회비">100만 원</td><td class="vt-c" data-l="총회 의결권"><span class="vt-y"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>있음</span></td><td data-l="핵심 혜택"><ul class="fv-c"><li>민간 및 정부 지원사업 우선 안내 및 협업</li><li>비즈니스 기술 교류 우선 제공</li></ul></td></tr><tr class="c full"><th scope="row">기업 정회원</th><td class="fee-c" data-l="연회비">300만 원</td><td class="vt-c" data-l="총회 의결권"><span class="vt-y"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>있음</span></td><td data-l="핵심 혜택"><ul class="fv-c"><li>기업 AX 전문가 기초상담</li><li>임직원 단체 AX 무료 교육 1회</li><li>정부 지원사업 협업</li></ul></td></tr><tr class="p full"><th scope="row">기업 프리미어 회원</th><td class="fee-c" data-l="연회비">1,000만 원</td><td class="vt-c" data-l="총회 의결권"><span class="vt-y"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>있음</span></td><td data-l="핵심 혜택"><ul class="fv-c"><li>AX 실행계획과 점검</li><li>맞춤 워크숍·교육</li><li>VIP 초청과 기업 소개</li><li>공동 프로젝트 우선 협의</li></ul></td></tr></tbody></table></div>
       <p class="mnote"><b>+</b><span><strong>*총회 의결권</strong> 개인 정회원과 기업 준회원·기업 정회원·기업 프리미어 회원은 정관상 정회원으로서 총회 의결권을 행사합니다. 의결권 행사 절차는 정관에 따릅니다. 또한 상위회원은 하위 회원의 모든 혜택을 포함합니다.</span></p>
     </div>
     <div class="npro rv">
@@ -1560,12 +1584,12 @@ html.lp-on{overflow:hidden}.lp:focus{outline:0}
     <div class="mp rv">
       <h3 class="mb-h">개인 회원 혜택</h3>
       <p class="mp-in">개인 정회원에게는 앞선 준회원 등급의 혜택이 포함됩니다. 정회원은 모든 등급에서 정관상 정회원으로서 총회 의결권을 행사합니다.</p>
-      <div class="tbl"><table class="bv-t"><thead><tr><th scope="col">회원 등급</th><th scope="col">제공 혜택</th><th scope="col">이용 내용</th></tr></thead><tbody><tr class="g"><th scope="rowgroup" rowspan="3">개인 준회원</th><td class="bv-n">AI 소식과 자료</td><td>AI 도구, 기업 활용 사례, 교육·공모 소식을 정기 뉴스레터로 받아봅니다. 관련 영상과 인터뷰는 T-AINET TV를 통해 소개합니다.</td></tr><tr class="g"><td class="bv-n">포럼·AI 영화 상영회 무료 초청</td><td>투모로우 포럼, 투모로우 AI 시네마 셀렉션 등 지정 프로그램에 무료로 초청합니다. 안내를 받고 관심 있는 행사에 신청할 수 있습니다.</td></tr><tr class="g"><td class="bv-n">기업 네트워킹 기회</td><td>AI 실무자, 창작자, 기업 관계자와 교류하고 상영회에서는 감독과의 대화(GV)를 통해 제작 과정과 사례를 접할 수 있습니다.</td></tr></tbody><tbody><tr class="g full"><th scope="rowgroup" rowspan="5">개인 정회원</th><td class="bv-n">무료 특강 연 2회 초청</td><td>생성형 AI 활용, 업무자동화, AI 콘텐츠 기획 등 개설된 지정 특강 중 관심 있는 강의를 선택할 수 있습니다.</td></tr><tr class="g full"><td class="bv-n">주요 행사 우선 초청</td><td>AI 이노베이션 갈라, AI 퓨처 서밋 등 주요 행사에 우선 초청하며, 지인 1인과 함께 참석할 수 있습니다.</td></tr><tr class="g full"><td class="bv-n">교육 회원가 할인</td><td>지정 유료 교육·워크숍을 회원가로 이용할 수 있습니다.</td></tr><tr class="g full"><td class="bv-n">AI 기술 시연 프로젝트 참여</td><td>AI 기술 시연 프로젝트에 참여하고, 위원회 활동, 포럼·상영회 운영, T-AINET TV 콘텐츠 기획 등 공개 모집하는 활동에 지원할 수 있습니다.</td></tr><tr class="g full"><td class="bv-n">기업 홍보영상 제작 <em class="nw">신규 가입</em></td><td>새로 가입하시면 1분 30초(90초) 안팎의 기업 홍보영상을 제작해 드립니다.</td></tr></tbody></table></div>
+      <div class="gcs"><article class="gc g"><header class="gc-h"><span class="gc-b" aria-hidden="true">준</span><div><h4>개인 준회원</h4><p><span>총회 의결권 없음</span></p></div><p class="gc-f"><small>연회비</small><b>10만 원</b></p></header><ul class="gc-l"><li><span class="gc-i"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18h-5"/><path d="M18 14h-8"/><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-4 0v-9a2 2 0 0 1 2-2h2"/><rect width="8" height="4" x="10" y="6" rx="1"/></svg></span><div><strong>AI 소식과 자료</strong><p>AI 도구, 기업 활용 사례, 교육·공모 소식을 정기 뉴스레터로 받아봅니다. 관련 영상과 인터뷰는 T-AINET TV를 통해 소개합니다.</p></div></li><li><span class="gc-i"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12.296 3.464 3.02 3.956"/><path d="M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3z"/><path d="M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="m6.18 5.276 3.1 3.899"/></svg></span><div><strong>포럼·AI 영화 상영회 무료 초청</strong><p>투모로우 포럼, 투모로우 AI 시네마 셀렉션 등 지정 프로그램에 무료로 초청합니다. 안내를 받고 관심 있는 행사에 신청할 수 있습니다.</p></div></li><li><span class="gc-i"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><path d="M16 3.128a4 4 0 0 1 0 7.744"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><circle cx="9" cy="7" r="4"/></svg></span><div><strong>기업 네트워킹 기회</strong><p>AI 실무자, 창작자, 기업 관계자와 교류하고 상영회에서는 감독과의 대화(GV)를 통해 제작 과정과 사례를 접할 수 있습니다.</p></div></li></ul></article><article class="gc g full"><header class="gc-h"><span class="gc-b" aria-hidden="true">정</span><div><h4>개인 정회원</h4><p><span>총회 의결권 있음</span><span>개인 준회원 혜택 모두 포함</span></p></div><p class="gc-f"><small>연회비</small><b>30만 원</b></p></header><ul class="gc-l"><li><span class="gc-i"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 3h20"/><path d="M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3"/><path d="m7 21 5-5 5 5"/></svg></span><div><strong>무료 특강 연 2회 초청</strong><p>생성형 AI 활용, 업무자동화, AI 콘텐츠 기획 등 개설된 지정 특강 중 관심 있는 강의를 선택할 수 있습니다.</p></div></li><li><span class="gc-i"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="m9 16 2 2 4-4"/></svg></span><div><strong>주요 행사 우선 초청</strong><p>AI 이노베이션 갈라, AI 퓨처 서밋 등 주요 행사에 우선 초청하며, 지인 1인과 함께 참석할 수 있습니다.</p></div></li><li><span class="gc-i"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/><path d="m15 9-6 6"/><path d="M9 9h.01"/><path d="M15 15h.01"/></svg></span><div><strong>교육 회원가 할인</strong><p>지정 유료 교육·워크숍을 회원가로 이용할 수 있습니다.</p></div></li><li><span class="gc-i"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2v6a2 2 0 0 0 .245.96l5.51 10.08A2 2 0 0 1 18 22H6a2 2 0 0 1-1.755-2.96l5.51-10.08A2 2 0 0 0 10 8V2"/><path d="M6.453 15h11.094"/><path d="M8.5 2h7"/></svg></span><div><strong>AI 기술 시연 프로젝트 참여</strong><p>AI 기술 시연 프로젝트에 참여하고, 위원회 활동, 포럼·상영회 운영, T-AINET TV 콘텐츠 기획 등 공개 모집하는 활동에 지원할 수 있습니다.</p></div></li><li><span class="gc-i"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5"/><rect x="2" y="6" width="14" height="12" rx="2"/></svg></span><div><strong>기업 홍보영상 제작 <em class="nw">신규 가입</em></strong><p>새로 가입하시면 1분 30초(90초) 안팎의 기업 홍보영상을 제작해 드립니다.</p></div></li></ul></article></div>
     </div>
     <div class="mp rv">
       <h3 class="mb-h">기업 회원 혜택</h3>
       <p class="mp-in">기업 정회원과 기업 프리미어 회원에게는 앞선 등급의 혜택이 포함됩니다. 기업 회원은 모든 등급에서 정관상 정회원으로서 총회 의결권을 행사합니다.</p>
-      <div class="tbl"><table class="bv-t"><thead><tr><th scope="col">회원 등급</th><th scope="col">제공 혜택</th><th scope="col">이용 내용</th></tr></thead><tbody><tr class="c"><th scope="rowgroup" rowspan="3">기업 준회원</th><td class="bv-n">지원사업 우선 안내 및 협업</td><td>민간 및 정부 지원사업을 우선 안내하고 협업합니다. 기업 내 지정 담당자에게 AI 정책, 기업 활용 사례, 교육 일정도 함께 제공합니다.</td></tr><tr class="c"><td class="bv-n">비즈니스 기술 교류 우선 제공</td><td>AI 기술기업, 교육·연구기관, 콘텐츠 제작사와 교류할 기회를 우선 제공합니다. 도입 경험을 듣고 협력 가능성을 논의할 수 있습니다.</td></tr><tr class="c"><td class="bv-n">공식 행사 2인 초청</td><td>지정 행사에 기업당 2인까지 초청합니다. 경영진과 실무자가 함께 참석해 AI 도입 전략과 현장 사례를 공유해 드립니다.</td></tr></tbody><tbody><tr class="c full"><th scope="rowgroup" rowspan="3">기업 정회원</th><td class="bv-n">AX 전문가 기초상담</td><td>반복 업무, 문서 관리, 고객 응대 등 AI 전환(AX)을 시도할 업무를 AX 전문가와 함께 찾습니다. 상담 후 실행 단계를 요약해 드립니다.</td></tr><tr class="c full"><td class="bv-n">임직원 단체 AX 무료 교육 1회</td><td>임직원 단체 AX 교육을 1회 무료로 제공합니다. 경영진과 실무 관리자의 역할에 맞는 AI 교육을 안내하고, 지정 과정에 우선 신청 또는 기업 회원가 혜택을 제공합니다.</td></tr><tr class="c full"><td class="bv-n">정부 지원사업 협업</td><td>기업의 업종과 도입 과제에 맞는 정부 지원사업 공동진행 및 협업을 통하여 정회원 기업을 지원합니다.</td></tr></tbody><tbody><tr class="p"><th scope="rowgroup" rowspan="6">기업 프리미어 회원</th><td class="bv-n">AX 실행계획과 점검</td><td>연 1회 맞춤형 과제 발굴 미팅으로 우선순위, 담당 부서, 시범 적용 범위와 성과 지표를 정리합니다.</td></tr><tr class="p"><td class="bv-n">맞춤 워크숍 및 맞춤교육</td><td>품질보고서 작성, 사내 문서 검색, 고객 문의 분류, 홍보 콘텐츠 제작 등 기업이 선택한 업무를 중심으로 임직원 워크숍 및 맞춤교육을 지원, 구성합니다.</td></tr><tr class="p"><td class="bv-n">공동 프로젝트 우선 협의</td><td>연구기관, AI 기술기업, 콘텐츠 제작사와 공동연구, 시범 적용, 교육과정 또는 콘텐츠 공동 제작의 추진 가능성을 우선 검토합니다.</td></tr><tr class="p"><td class="bv-n">VIP 초청과 기업 소개</td><td>지정 행사에 대표 또는 임원을 VIP로 초청하고 법인 홈페이지에 기업 로고·소개문·링크를 게재합니다. 우수 사례는 행사 발표나 T-AINET TV 인터뷰를 협의할 수 있습니다.</td></tr><tr class="p"><td class="bv-n">협력기관 미팅 주선</td><td>기업의 실행과제에 맞는 정부·지자체 사업을 살피고, 공동 추진 조건이 맞는 경우 연구기관·지원기관·협력기업과의 미팅을 주선합니다.</td></tr><tr class="p"><td class="bv-n">「김부장의 AI 급소」 40시간 교육 무료 <em class="nw">신규 가입</em></td><td>새로 가입하시면 기업 업무자동화와 전사적 AI 에이전트 교육 40시간 과정을 무료로 제공합니다.</td></tr></tbody></table></div>
+      <div class="gcs"><article class="gc c"><header class="gc-h"><span class="gc-b" aria-hidden="true">준</span><div><h4>기업 준회원</h4><p><span>총회 의결권 있음</span></p></div><p class="gc-f"><small>연회비</small><b>100만 원</b></p></header><ul class="gc-l"><li><span class="gc-i"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 18v-7"/><path d="M11.12 2.198a2 2 0 0 1 1.76.006l7.866 3.847c.476.233.31.949-.22.949H3.474c-.53 0-.695-.716-.22-.949z"/><path d="M14 18v-7"/><path d="M18 18v-7"/><path d="M3 22h18"/><path d="M6 18v-7"/></svg></span><div><strong>지원사업 우선 안내 및 협업</strong><p>민간 및 정부 지원사업을 우선 안내하고 협업합니다. 기업 내 지정 담당자에게 AI 정책, 기업 활용 사례, 교육 일정도 함께 제공합니다.</p></div></li><li><span class="gc-i"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m17 2 4 4-4 4"/><path d="M3 11v-1a4 4 0 0 1 4-4h14"/><path d="m7 22-4-4 4-4"/><path d="M21 13v1a4 4 0 0 1-4 4H3"/></svg></span><div><strong>비즈니스 기술 교류 우선 제공</strong><p>AI 기술기업, 교육·연구기관, 콘텐츠 제작사와 교류할 기회를 우선 제공합니다. 도입 경험을 듣고 협력 가능성을 논의할 수 있습니다.</p></div></li><li><span class="gc-i"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><line x1="19" x2="19" y1="8" y2="14"/><line x1="22" x2="16" y1="11" y2="11"/></svg></span><div><strong>공식 행사 2인 초청</strong><p>지정 행사에 기업당 2인까지 초청합니다. 경영진과 실무자가 함께 참석해 AI 도입 전략과 현장 사례를 공유해 드립니다.</p></div></li></ul></article><article class="gc c full"><header class="gc-h"><span class="gc-b" aria-hidden="true">정</span><div><h4>기업 정회원</h4><p><span>총회 의결권 있음</span><span>기업 준회원 혜택 모두 포함</span></p></div><p class="gc-f"><small>연회비</small><b>300만 원</b></p></header><ul class="gc-l"><li><span class="gc-i"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 10a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 14.286V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/><path d="M20 9a2 2 0 0 1 2 2v10.286a.71.71 0 0 1-1.212.502l-2.202-2.202A2 2 0 0 0 17.172 19H10a2 2 0 0 1-2-2v-1"/></svg></span><div><strong>AX 전문가 기초상담</strong><p>반복 업무, 문서 관리, 고객 응대 등 AI 전환(AX)을 시도할 업무를 AX 전문가와 함께 찾습니다. 상담 후 실행 단계를 요약해 드립니다.</p></div></li><li><span class="gc-i"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg></span><div><strong>임직원 단체 AX 무료 교육 1회</strong><p>임직원 단체 AX 교육을 1회 무료로 제공합니다. 경영진과 실무 관리자의 역할에 맞는 AI 교육을 안내하고, 지정 과정에 우선 신청 또는 기업 회원가 혜택을 제공합니다.</p></div></li><li><span class="gc-i"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"/><path d="m21 3 1 11h-2"/><path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3"/><path d="M3 4h8"/></svg></span><div><strong>정부 지원사업 협업</strong><p>기업의 업종과 도입 과제에 맞는 정부 지원사업 공동진행 및 협업을 통하여 정회원 기업을 지원합니다.</p></div></li></ul></article><article class="gc p full"><header class="gc-h"><span class="gc-b" aria-hidden="true">P</span><div><h4>기업 프리미어 회원</h4><p><span>총회 의결권 있음</span><span>기업 정회원 혜택 모두 포함</span></p></div><p class="gc-f"><small>연회비</small><b>1,000만 원</b></p></header><ul class="gc-l"><li><span class="gc-i"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg></span><div><strong>AX 실행계획과 점검</strong><p>연 1회 맞춤형 과제 발굴 미팅으로 우선순위, 담당 부서, 시범 적용 범위와 성과 지표를 정리합니다.</p></div></li><li><span class="gc-i"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z"/></svg></span><div><strong>맞춤 워크숍 및 맞춤교육</strong><p>품질보고서 작성, 사내 문서 검색, 고객 문의 분류, 홍보 콘텐츠 제작 등 기업이 선택한 업무를 중심으로 임직원 워크숍 및 맞춤교육을 지원, 구성합니다.</p></div></li><li><span class="gc-i"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.39 4.39a1 1 0 0 0 1.68-.474 2.5 2.5 0 1 1 3.014 3.015 1 1 0 0 0-.474 1.68l1.683 1.682a2.414 2.414 0 0 1 0 3.414L19.61 15.39a1 1 0 0 1-1.68-.474 2.5 2.5 0 1 0-3.014 3.015 1 1 0 0 1 .474 1.68l-1.683 1.682a2.414 2.414 0 0 1-3.414 0L8.61 19.61a1 1 0 0 0-1.68.474 2.5 2.5 0 1 1-3.014-3.015 1 1 0 0 0 .474-1.68l-1.683-1.682a2.414 2.414 0 0 1 0-3.414L4.39 8.61a1 1 0 0 1 1.68.474 2.5 2.5 0 1 0 3.014-3.015 1 1 0 0 1-.474-1.68l1.683-1.682a2.414 2.414 0 0 1 3.414 0z"/></svg></span><div><strong>공동 프로젝트 우선 협의</strong><p>연구기관, AI 기술기업, 콘텐츠 제작사와 공동연구, 시범 적용, 교육과정 또는 콘텐츠 공동 제작의 추진 가능성을 우선 검토합니다.</p></div></li><li><span class="gc-i"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 3 8 9l4 13 4-13-2.5-6"/><path d="M17 3a2 2 0 0 1 1.6.8l3 4a2 2 0 0 1 .013 2.382l-7.99 10.986a2 2 0 0 1-3.247 0l-7.99-10.986A2 2 0 0 1 2.4 7.8l2.998-3.997A2 2 0 0 1 7 3z"/><path d="M2 9h20"/></svg></span><div><strong>VIP 초청과 기업 소개</strong><p>지정 행사에 대표 또는 임원을 VIP로 초청하고 법인 홈페이지에 기업 로고·소개문·링크를 게재합니다. 우수 사례는 행사 발표나 T-AINET TV 인터뷰를 협의할 수 있습니다.</p></div></li><li><span class="gc-i"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="16" y="16" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="9" y="2" width="6" height="6" rx="1"/><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"/><path d="M12 12V8"/></svg></span><div><strong>협력기관 미팅 주선</strong><p>기업의 실행과제에 맞는 정부·지자체 사업을 살피고, 공동 추진 조건이 맞는 경우 연구기관·지원기관·협력기업과의 미팅을 주선합니다.</p></div></li><li><span class="gc-i"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span><div><strong>「김부장의 AI 급소」 40시간 교육 무료 <em class="nw">신규 가입</em></strong><p>새로 가입하시면 기업 업무자동화와 전사적 AI 에이전트 교육 40시간 과정을 무료로 제공합니다.</p></div></li></ul></article></div>
       <p class="mnote"><b>+</b><span><strong>혜택 이용 안내</strong> 행사 초청과 교육 우대는 프로그램별 좌석, 참가비와 신청 조건에 따릅니다. 시범사업 구축·공동연구·콘텐츠 제작의 추진 범위와 비용은 별도로 협의합니다(신규 회원 특별 혜택은 제외).</span></p>
     </div>
     <div class="mcta rv"><a class="pt-go" href="https://docs.google.com/forms/d/e/1FAIpQLSfnb4rW1iHMBKqhzkMI2J6PNk3kAaIlAO6jFoAGTudY1iKJDw/viewform" target="_blank" rel="noopener">회원 가입 신청 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
@@ -1586,11 +1610,12 @@ html.lp-on{overflow:hidden}.lp:focus{outline:0}
           <div class="r"><dt>법인명</dt><dd><span class="k">(사)내일의에이아이네트워크</span></dd></div>
           <div class="r"><dt>영문명</dt><dd><span class="k">Tomorrow's AI Network Association</span></dd></div>
           <div class="r"><dt>법인 형태</dt><dd>비영리 사단법인</dd></div>
+          <div class="r"><dt>설립 허가</dt><dd><span class="k">과학기술정보통신부 소관 비영리법인</span> <span class="k">설립허가 제2026320003호</span> <span class="k">(2026. 11. 26.)</span></dd></div>
           <div class="r"><dt>설립 지역</dt><dd><span class="k">부산광역시</span></dd></div>
           <div class="r"><dt>교육 기관</dt><dd>AI CAMPUS</dd></div>
           <div class="r"><dt>연구 기관</dt><dd>AI 미래전략연구원</dd></div>
           <div class="r"><dt>주요 대상</dt><dd><span class="k">시민, 청년, 취약계층,</span> <span class="k">기업, 공공기관, AI 전문가</span></dd></div>
-          <div class="r"><dt>주소</dt><dd><span class="k">부산광역시 남구</span> <span class="k">수영로298번길 39-12,</span> <span class="k">1층 (대연동)</span></dd></div>
+          <div class="r"><dt>주소</dt><dd><span class="k">부산광역시 수영구</span> <span class="k">수영로 465, 6F</span></dd></div>
           <div class="r"><dt>대표전화</dt><dd><a href="tel:18008327">1800-8327</a></dd></div>
           <div class="r"><dt>이메일</dt><dd><a href="mailto:t.ainet.org@gmail.com">t.ainet.org@gmail.com</a></dd></div>
           <div class="r"><dt>웹사이트</dt><dd><a href="https://www.tomorrowainetwork.com" rel="noopener">www.tomorrowainetwork.com</a></dd></div>
@@ -1877,8 +1902,8 @@ html.lp-on{overflow:hidden}.lp:focus{outline:0}
       </a>
     </div>
     <div class="cp">
-      <p><span class="k">(사)내일의에이아이네트워크</span></p>
-      <p class="ct"><span class="k">부산광역시 남구 수영로298번길 39-12, 1층 (대연동)</span> <span class="k">대표전화 <a href="tel:18008327">1800-8327</a></span> <span class="k">이메일 <a href="mailto:t.ainet.org@gmail.com">t.ainet.org@gmail.com</a></span> <span class="k"><a href="https://www.tomorrowainetwork.com" rel="noopener">www.tomorrowainetwork.com</a></span></p>
+      <p><span class="k">(사)내일의에이아이네트워크</span> <span class="k">과학기술정보통신부 소관 비영리법인 설립허가 제2026320003호 (2026. 11. 26.)</span></p>
+      <p class="ct"><span class="k">부산광역시 수영구 수영로 465, 6F</span> <span class="k">대표전화 <a href="tel:18008327">1800-8327</a></span> <span class="k">이메일 <a href="mailto:t.ainet.org@gmail.com">t.ainet.org@gmail.com</a></span> <span class="k"><a href="https://www.tomorrowainetwork.com" rel="noopener">www.tomorrowainetwork.com</a></span></p>
       <p><span class="k">© 2026</span> <span class="k">Tomorrow's AI Network Association</span></p>
     </div>
   </div>
